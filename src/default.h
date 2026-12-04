@@ -388,7 +388,7 @@ cfoption icewm_preferences[] = {
 #endif
     OBV("ConfirmLogout",                        &confirmLogout,                 "Confirm logout"),
 #ifdef CONFIG_SHAPE
-    OBV("ShapesProtectClientWindow",            &protectClientWindow,           "Don't cut client windows by shapes set trough frame corner pixmap"),
+    OBV("ShapesProtectClientWindow",            &protectClientWindow,           "Don't cut client windows by shapes set through frame corner pixmap"),
 #endif
     OBV("XRRDisable",                           &xrrDisable,                    "Disable use of new XRANDR API for dual head (nvidia workaround)"),
     OBV("PreferFreetypeFonts",                  &fontPreferFreetype,            "Favour Xft fonts over core X11 fonts where possible"),

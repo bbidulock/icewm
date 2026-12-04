@@ -626,7 +626,7 @@ Confirm logout.
 
 =item B<ShapesProtectClientWindow>=1
 
-Don't cut client windows by shapes set trough frame corner pixmap.
+Don't cut client windows by shapes set through frame corner pixmap.
 
 =item B<XRRDisable>=1
 
