@@ -209,7 +209,7 @@ char* MenuLoader::parseAMenu(char *p, ObjectContainer *container)
             container->addContainer(name.cstr(), icon, sub);
 
     } else {
-        msg(_("Unexepected menu keyword: '%s'"), name.cstr());
+        msg(_("Unexpected menu keyword: '%s'"), name.cstr());
         return p;
     }
     return p;

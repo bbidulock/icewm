@@ -742,7 +742,7 @@ void MenuNode::sink_in(DesktopFilePtr pDf) {
         cur->apps.emplace(pDf->GetNamePtr(), AppEntry(pDf));
     };
 
-    auto add_sub_menues = [&](const t_menu_path &mp, MenuNode *cur,
+    auto add_sub_menus = [&](const t_menu_path &mp, MenuNode *cur,
                               int roffset = -1) {
         auto itLast = mp.end() + roffset;
         for (auto it = itLast; it >= mp.begin(); --it)
@@ -763,15 +763,15 @@ void MenuNode::sink_in(DesktopFilePtr pDf) {
                         install(&submenus[mk]);
                 } else if (!mk.empty()) {
                     // easy case, path to the exact main category is known
-                    install(add_sub_menues(*iPath, this, -1));
+                    install(add_sub_menus(*iPath, this, -1));
                 } else {
                     // apply to all cats as per spec
                     if (main_cats.empty())
-                        install(add_sub_menues(*iPath, &submenus[OTH], -2));
+                        install(add_sub_menus(*iPath, &submenus[OTH], -2));
                     else {
                         for (const auto &any_mk : main_cats) {
                             install(
-                                add_sub_menues(*iPath, &submenus[any_mk], -2));
+                                add_sub_menus(*iPath, &submenus[any_mk], -2));
                         }
                     }
                 }
@@ -990,8 +990,7 @@ static void help(bool to_stderr, int xit) {
              "--sep-before\tPrint separator before the contents\n"
              "--sep-after\tPrint separator only after contents\n"
              "--no-sep-others\tLegacy, has no effect\n"
-             "--no-sub-cats\tNo additional subcategories, just one level of "
-             "menues\n"
+             "--no-sub-cats\tNo extra subcategories, just one level of menus\n"
              "--flat\t\tDisplay all apps in one layer with category hints\n"
              "--flat-sep=STR\tCategory separator string used in flat mode "
              "(default: ' / ')\n"

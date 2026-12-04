@@ -346,7 +346,7 @@ msgid ""
 "--sep-before\tPrint separator before the contents\n"
 "--sep-after\tPrint separator only after contents\n"
 "--no-sep-others\tLegacy, has no effect\n"
-"--no-sub-cats\tNo additional subcategories, just one level of menues\n"
+"--no-sub-cats\tNo extra subcategories, just one level of menus\n"
 "--flat\t\tDisplay all apps in one layer with category hints\n"
 "--flat-sep=STR\tCategory separator string used in flat mode (default: ' / "
 "')\n"
@@ -2303,7 +2303,7 @@ msgstr ""
 
 #: src/wmmenu.cc:212
 #, c-format
-msgid "Unexepected menu keyword: '%s'"
+msgid "Unexpected menu keyword: '%s'"
 msgstr ""
 
 #: src/wmmenu.cc:266
