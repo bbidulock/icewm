@@ -12,7 +12,7 @@ B<icewm-menu-xrandr>
 
 B<icewm-menu-xrandr> is a helper to manage multi-screen configurations
 in a semi-automated way. It is a regular icewm menu generator that
-detects the available xrandr screens (i.e. connected monitors) and
+detects the available xrandr screens (i.e., connected monitors) and
 creates menu entries that call the xrandr command to setup this
 configuration.
 
@@ -57,7 +57,7 @@ and accept the same options as I<xrandr>.
 =item B<--activate combo-name>
 
 A shortcut to run the activation command of the specified combo, just
-like I<IceWM> would run the commmand when selected from the menu or
+like I<IceWM> would run the command when selected from the menu or
 quick-switch dialog. The I<combo-name> parameter needs to match the
 displayed name exactly.
 
