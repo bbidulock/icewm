@@ -381,8 +381,8 @@ msgstr ""
 "ОПЦІЇ:\n"
 "-g, --generic        Включити GenericName у дужки програм\n"
 "-o, --output=ФАЙЛ\tЗаписати вихідні дані у ФАЙЛ\n"
-"-t, --terminal=НАЗВА    Використовувати НАЗВУ для терміналу, що має опцію “-e"
-"”\n"
+"-t, --terminal=НАЗВА    Використовувати НАЗВУ для терміналу, що має опцію “-"
+"e”\n"
 "-s, --no-lone-app    Перемістити окремі елементи до батьківського меню\n"
 "-S, --no-lone-hint    Як -s, але додати оригінальні підменю\n"
 "-d, --deadline-apps=N    Припинити завантаження інформації про програми "
@@ -2376,7 +2376,8 @@ msgstr "  -o, --output=ФАЙЛ         Перенаправити весь ви
 
 #: src/wmapp.cc:1735
 msgid "  -i, --install=THEME Install THEME from extra or 'list'.\n"
-msgstr "  -i, --install=ТЕМА        Встановити ТЕМУ з icewm-extra або 'list'.\n"
+msgstr ""
+"  -i, --install=ТЕМА        Встановити ТЕМУ з icewm-extra або 'list'.\n"
 
 #: src/wmapp.cc:1738
 #, c-format
