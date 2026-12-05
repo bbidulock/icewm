@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: icewm 1.2.23\n"
 "Report-Msgid-Bugs-To: https://github.com/ice-wm/icewm/issues\n"
 "POT-Creation-Date: 2026-01-01 12:41+0100\n"
-"PO-Revision-Date: 2025-09-25 13:59+0000\n"
+"PO-Revision-Date: 2026-12-05 13:13+0000\n"
 "Last-Translator: Freek de Kruijf <freek@opensuse.org>\n"
 "Language-Team: Dutch <https://l10n.opensuse.org/projects/icewm/icewm-1-4-"
 "branch/nl/>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.13.3\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src/aapm.cc:113
 #, c-format
@@ -26,12 +26,12 @@ msgstr "Kan het APM-apparaat %s niet openen"
 #: src/aapm.cc:121 src/aapm.cc:139
 #, c-format
 msgid "Can't ioctl the APM device %s"
-msgstr "Kan geen ioctl uitvoeren op het APM-apparaat %s"
+msgstr "Kan ioctl niet uitvoeren op het APM-apparaat %s"
 
 #: src/aapm.cc:169
 #, c-format
 msgid "Unknown format used by APM device %s (%d)."
-msgstr "Het APM-apparaat gebruikte een onbekend format %s (%d)."
+msgstr "Het APM-apparaat %s gebruikte een onbekend format (%d)."
 
 #: src/aapm.cc:201 src/aapm.cc:471 src/aapm.cc:630 src/aapm.cc:754
 msgid " - Power"
