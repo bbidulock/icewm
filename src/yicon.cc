@@ -735,7 +735,7 @@ bool YIcon::draw(Graphics& g, int x, int y, unsigned size) {
             }
         }
     }
-    if (pict) {
+    if (pict && g.picture()) {
         XRenderComposite(xapp->display(), PictOpOver,
                          pict, None, g.picture(), 0, 0, 0, 0,
                          x - g.xorigin(), y - g.yorigin(), size, size);
