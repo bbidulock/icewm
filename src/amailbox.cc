@@ -718,7 +718,7 @@ bool MailBoxStatus::picture() {
         G.clear();
 
     return (fState != fOldState)
-         ? draw(G), true : create;
+         ? draw(G), (fOldState = fState), true : create;
 }
 
 ref<YPixmap> MailBoxStatus::statePixmap() {
@@ -759,8 +759,12 @@ void MailBoxStatus::draw(Graphics& g) {
             g.fillRect(0, 0, width(), height());
         }
     }
-    if (pixmap != null)
-        g.drawPixmap(pixmap, 0, 0);
+    if (pixmap != null) {
+        if (pixmap->image() != null)
+            g.drawImage(pixmap->image(), 0, 0);
+        else
+            g.drawPixmap(pixmap, 0, 0);
+    }
 }
 
 void MailBoxStatus::handleClick(const XButtonEvent &up, int count) {
