@@ -915,6 +915,9 @@ XRenderPictFormat* YXApplication::formatForDepth(unsigned depth) const {
     XRenderPictFormat* format =
         depth == 32 ? fFormat32 :
         depth == 24 ? fFormat24 :
+        depth == unsigned(DefaultDepth(display(), screen())) ?
+            XRenderFindVisualFormat( display(),
+                                     DefaultVisual(display(), screen())) :
         nullptr;
     return format;
 }
@@ -923,8 +926,11 @@ XRenderPictFormat* YXApplication::findFormat(int depth) const {
     XRenderPictFormat* format = nullptr;
     if (depth == 32)
         format = XRenderFindStandardFormat(fDisplay, PictStandardARGB32);
-    if (depth == 24)
+    else if (depth == 24)
         format = XRenderFindStandardFormat(fDisplay, PictStandardRGB24);
+    else if (depth == DefaultDepth(fDisplay, fScreen))
+        format = XRenderFindVisualFormat( fDisplay,
+                                          DefaultVisual(fDisplay, fScreen));
     return format;
 }
 
@@ -1073,7 +1079,8 @@ YXApplication::YXApplication(int *argc, char ***argv, const char *displayName):
     fVisual24( findVisual(24)),
     fColormap32( getColormap(32)),
     fColormap24( getColormap(24)),
-    fAlpha( alphaBlending && fVisual32 && fColormap32 ),
+    fAlpha( alphaBlending && fVisual32 && fColormap32
+             && DefaultDepth(fDisplay, fScreen) >= 24 ),
     fDepth( fAlpha ? 32 : fVisual24 ? 24 : DefaultDepth(fDisplay, fScreen)),
     fVisual( visualForDepth(fDepth)),
     fColormap( colormapForDepth(fDepth)),
