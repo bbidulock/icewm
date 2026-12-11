@@ -93,7 +93,7 @@ msgstr ""
 #, c-format
 msgid ""
 "\n"
-"Ram (free): %5.3f (%.3f) G"
+"RAM (free): %5.3f (%.3f) G"
 msgstr ""
 
 #: src/acpustatus.cc:572
@@ -129,7 +129,7 @@ msgstr ""
 #, c-format
 msgid ""
 "\n"
-"Ram (user): %5.3f (%.3f) G"
+"RAM (user): %5.3f (%.3f) G"
 msgstr ""
 
 #: src/acpustatus.cc:905

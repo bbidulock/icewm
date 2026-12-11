@@ -97,7 +97,7 @@ msgstr "CPU %s Auslastung: %3.2f %3.2f %3.2f, %u"
 #, c-format
 msgid ""
 "\n"
-"Ram (free): %5.3f (%.3f) G"
+"RAM (free): %5.3f (%.3f) G"
 msgstr ""
 "\n"
 "RAM (frei):\t%5.3f (%.3f) G"
@@ -141,10 +141,10 @@ msgstr "Last: "
 #, c-format
 msgid ""
 "\n"
-"Ram (user): %5.3f (%.3f) G"
+"RAM (user): %5.3f (%.3f) G"
 msgstr ""
 "\n"
-"Ram (Benutzer)%5.3f (%.3f) G"
+"RAM (Benutzer)%5.3f (%.3f) G"
 
 #: src/acpustatus.cc:905
 #, c-format

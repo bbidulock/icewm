@@ -564,7 +564,7 @@ void CPUStatus::updateToolTip() {
         if (cpustatusShowRamUsage) {
 #define MBnorm(x) ((float)x * (float)sys.mem_unit / 1048576.0f)
 #define GBnorm(x) ((double)x * (double)sys.mem_unit / 1073741824.0)
-            more=snprintf(pos, rest, _("\nRam (free): %5.3f (%.3f) G"),
+            more=snprintf(pos, rest, _("\nRAM (free): %5.3f (%.3f) G"),
                     GBnorm(sys.totalram), GBnorm(sys.freeram));
             ___checkspace;
         }
@@ -628,7 +628,7 @@ void CPUStatus::updateToolTip() {
 
     if (data[0] && data[1]) {
         snprintf(buf + strlen(buf), sizeof buf - strlen(buf),
-                _("\nRam (user): %5.3f (%.3f) G"),
+                _("\nRAM (user): %5.3f (%.3f) G"),
                 (data[0] >> 20) * 1e-3, (data[1] >> 20) * 1e-3);
     }
 #endif

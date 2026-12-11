@@ -97,7 +97,7 @@ msgstr "CPU Натоварване: %3.2f %3.2f %3.2f, %u времетраене
 #, fuzzy, c-format
 msgid ""
 "\n"
-"Ram (free): %5.3f (%.3f) G"
+"RAM (free): %5.3f (%.3f) G"
 msgstr ""
 "\n"
 "Свободна памет:%5.2f%.2f МБ"
@@ -140,7 +140,7 @@ msgstr "CPU Натоварване: "
 #, fuzzy, c-format
 msgid ""
 "\n"
-"Ram (user): %5.3f (%.3f) G"
+"RAM (user): %5.3f (%.3f) G"
 msgstr ""
 "\n"
 "Свободна памет:%5.2f%.2f МБ"

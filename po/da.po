@@ -95,10 +95,10 @@ msgstr "CPU %s-belastning: %3.2f %3.2f %3.2f, %u"
 #, c-format
 msgid ""
 "\n"
-"Ram (free): %5.3f (%.3f) G"
+"RAM (free): %5.3f (%.3f) G"
 msgstr ""
 "\n"
-"Ram (ledig): %5.3f (%.3f) G"
+"RAM (ledig): %5.3f (%.3f) G"
 
 #: src/acpustatus.cc:572
 #, c-format
@@ -139,10 +139,10 @@ msgstr "Belastning: "
 #, c-format
 msgid ""
 "\n"
-"Ram (user): %5.3f (%.3f) G"
+"RAM (user): %5.3f (%.3f) G"
 msgstr ""
 "\n"
-"Ram (bruger): %5.3f (%.3f) G"
+"RAM (bruger): %5.3f (%.3f) G"
 
 #: src/acpustatus.cc:905
 #, c-format

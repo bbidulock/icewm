@@ -95,10 +95,10 @@ msgstr ""
 #, fuzzy, c-format
 msgid ""
 "\n"
-"Ram (free): %5.3f (%.3f) G"
+"RAM (free): %5.3f (%.3f) G"
 msgstr ""
 "\n"
-"Ram (trống): %5.2f (%.2f) M"
+"RAM (trống): %5.2f (%.2f) M"
 
 #: src/acpustatus.cc:572
 #, fuzzy, c-format
@@ -140,10 +140,10 @@ msgstr "Tải CPU: "
 #, fuzzy, c-format
 msgid ""
 "\n"
-"Ram (user): %5.3f (%.3f) G"
+"RAM (user): %5.3f (%.3f) G"
 msgstr ""
 "\n"
-"Ram (trống): %5.2f (%.2f) M"
+"RAM (trống): %5.2f (%.2f) M"
 
 #: src/acpustatus.cc:905
 #, c-format

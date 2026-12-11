@@ -96,7 +96,7 @@ msgstr "CPU %s 로드: %3.2f %3.2f %3.2f, %u"
 #, c-format
 msgid ""
 "\n"
-"Ram (free): %5.3f (%.3f) G"
+"RAM (free): %5.3f (%.3f) G"
 msgstr ""
 "\n"
 "램(여유): %5.3f(%.3f)G"
@@ -140,10 +140,10 @@ msgstr "로드: "
 #, c-format
 msgid ""
 "\n"
-"Ram (user): %5.3f (%.3f) G"
+"RAM (user): %5.3f (%.3f) G"
 msgstr ""
 "\n"
-"Ram(사용자): %5.3f (%.3f) G"
+"RAM(사용자): %5.3f (%.3f) G"
 
 #: src/acpustatus.cc:905
 #, c-format
