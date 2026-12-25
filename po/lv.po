@@ -9,8 +9,8 @@ msgstr ""
 "Project-Id-Version: IceWM\n"
 "Report-Msgid-Bugs-To: https://github.com/ice-wm/icewm/issues\n"
 "POT-Creation-Date: 2026-12-06 18:46+0100\n"
-"PO-Revision-Date: 2023-08-18 14:15+0000\n"
-"Last-Translator: Gustavs Kivlenieks <kivlenieksgustavs@proton.me>\n"
+"PO-Revision-Date: 2026-12-25 17:43+0000\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://l10n.opensuse.org/projects/icewm/icewm-1-4-"
 "branch/lv/>\n"
 "Language: lv\n"
@@ -19,24 +19,24 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 4.9.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 "X-Poedit-Language: Latvian\n"
 "X-Poedit-Country: LATVIA\n"
 
 #: src/aapm.cc:113
-#, fuzzy, c-format
+#, c-format
 msgid "Can't open the APM device %s"
-msgstr "Nevaru atrast pikseļu karti %s"
+msgstr "Neizdevās atvērt APM ierīci %s"
 
 #: src/aapm.cc:121 src/aapm.cc:139
 #, c-format
 msgid "Can't ioctl the APM device %s"
-msgstr ""
+msgstr "Neizdevās izpildīt APM ierīces %s ioctl"
 
 #: src/aapm.cc:169
 #, c-format
 msgid "Unknown format used by APM device %s (%d)."
-msgstr ""
+msgstr "APM ierīce %s lieto nezināmu formātu (%d)."
 
 #: src/aapm.cc:201 src/aapm.cc:471 src/aapm.cc:630 src/aapm.cc:754
 msgid " - Power"
@@ -48,11 +48,11 @@ msgstr "B"
 
 #: src/aapm.cc:207 src/aapm.cc:448 src/aapm.cc:613 src/aapm.cc:722
 msgid " - Charging"
-msgstr " - Lādējas"
+msgstr " - Uzlādē"
 
 #: src/aapm.cc:209 src/aapm.cc:450 src/aapm.cc:615
 msgid "C"
-msgstr "L"
+msgstr "U"
 
 #: src/aapm.cc:452
 msgid " - Full"
@@ -61,11 +61,11 @@ msgstr " - Pilns"
 #: src/aapm.cc:936
 #, c-format
 msgid "power:\t%s"
-msgstr ""
+msgstr "barošana:\t%s"
 
 #: src/aclock.cc:200
 msgid "CLOCK"
-msgstr ""
+msgstr "PULKSTENIS"
 
 #: src/aclock.cc:206
 msgid "Date"
@@ -73,27 +73,27 @@ msgstr "Datums"
 
 #: src/aclock.cc:207 src/themes.cc:76
 msgid "Default"
-msgstr "Noklusētā"
+msgstr "Noklusējuma"
 
 #: src/aclock.cc:208 src/acpustatus.cc:909 src/amailbox.cc:964
 #: src/amemstatus.cc:303
 msgid "_Disable"
-msgstr ""
+msgstr "_Atspējot"
 
 #: src/aclock.cc:209
 msgid "_UTC"
-msgstr ""
+msgstr "_UTC"
 
 #. TRANSLATORS: Please translate the string "C" into "Celsius Temperature" in your language.
 #. TRANSLATORS: Please make sure the translated string could be shown in your non-utf8 locale.
 #: src/acpustatus.cc:357
 msgid "°C"
-msgstr ""
+msgstr "°C"
 
 #: src/acpustatus.cc:561
 #, c-format
 msgid "CPU %s Load: %3.2f %3.2f %3.2f, %u"
-msgstr ""
+msgstr "CPU %s noslodze: %3.2f %3.2f %3.2f, %u"
 
 #: src/acpustatus.cc:567
 #, c-format
@@ -101,6 +101,8 @@ msgid ""
 "\n"
 "Ram (free): %5.3f (%.3f) G"
 msgstr ""
+"\n"
+"RAM (brīvā): %5.3f (%.3f) G"
 
 #: src/acpustatus.cc:572
 #, c-format
@@ -108,6 +110,8 @@ msgid ""
 "\n"
 "Swap (free): %.3f (%.3f) G"
 msgstr ""
+"\n"
+"Maiņatmiņa (brīvā): %.3f (%.3f) G"
 
 #: src/acpustatus.cc:580
 #, c-format
@@ -115,6 +119,8 @@ msgid ""
 "\n"
 "ACPI Temp: "
 msgstr ""
+"\n"
+"ACPI temp.: "
 
 #: src/acpustatus.cc:601 src/acpustatus.cc:639
 #, c-format
@@ -122,15 +128,16 @@ msgid ""
 "\n"
 "CPU Freq: %.3fGHz"
 msgstr ""
+"\n"
+"CPU frekv.: %.3fGHz"
 
 #: src/acpustatus.cc:616 src/acpustatus.cc:904
 msgid "CPU"
-msgstr ""
+msgstr "CPU"
 
 #: src/acpustatus.cc:616
-#, fuzzy
 msgid "Load: "
-msgstr "CP noslodze:"
+msgstr "Noslodze: "
 
 #: src/acpustatus.cc:631
 #, c-format
@@ -138,178 +145,179 @@ msgid ""
 "\n"
 "Ram (user): %5.3f (%.3f) G"
 msgstr ""
+"\n"
+"RAM (lietotāja): %5.3f (%.3f) G"
 
 #: src/acpustatus.cc:905
 #, c-format
 msgid "CPU%d"
-msgstr ""
+msgstr "CPU%d"
 
 #: src/acpustatus.cc:911
 msgid "_Combine"
-msgstr ""
+msgstr "Ap_vienot"
 
 #: src/acpustatus.cc:913
 msgid "_Separate"
-msgstr ""
+msgstr "At_dalīt"
 
 #: src/akeyboard.cc:78 src/icesm.cc:478 src/wmmenu.cc:499
 #, c-format
 msgid "%s exited with status %d."
-msgstr ""
+msgstr "%s beidzās ar statusu %d."
 
 #: src/akeyboard.cc:81 src/icesm.cc:484 src/icesm.cc:638 src/wmmenu.cc:502
 #, c-format
 msgid "%s was killed by signal %d."
-msgstr ""
+msgstr "%s nobeidza signāls %d."
 
 #: src/akeyboard.cc:94
 msgid "rules:"
-msgstr ""
+msgstr "kārtulas:"
 
 #: src/akeyboard.cc:95
 msgid "model:"
-msgstr ""
+msgstr "modelis:"
 
 #: src/akeyboard.cc:96
 msgid "layout:"
-msgstr ""
+msgstr "izkārtojums:"
 
 #: src/akeyboard.cc:97
-#, fuzzy
 msgid "options:"
-msgstr "Kļūdaina opcija: %s"
+msgstr "opcijas:"
 
 #: src/akeyboard.cc:153
 msgid "Keyboard"
-msgstr ""
+msgstr "Tastatūra"
 
 #: src/amailbox.cc:64
 #, c-format
 msgid "Invalid mailbox protocol: \"%s\""
-msgstr "Nezināms pasta kastītes protokols: \"%s\""
+msgstr "Nederīgs pastkastes protokols: „%s”"
 
 #: src/amailbox.cc:66
 #, c-format
 msgid "Invalid mailbox path: \"%s\""
-msgstr "Nezināms pasta kastītes ceļš: \"%s\""
+msgstr "Nederīgs pastkastes ceļš: „%s”"
 
 #: src/amailbox.cc:140
 #, c-format
 msgid "DNS name lookup failed for %s"
-msgstr ""
+msgstr "Neizdevās atrast %s DNS nosaukumu"
 
 #: src/amailbox.cc:156
-#, fuzzy, c-format
+#, c-format
 msgid "Invalid mailbox port: \"%s\""
-msgstr "Nezināms pasta kastītes ceļš: \"%s\""
+msgstr "Nederīgs pastkastes ports: „%s”"
 
 #: src/amailbox.cc:314
-#, fuzzy, c-format
+#, c-format
 msgid "Could not connect to %s: %s"
-msgstr "Nevaru pieslēgties YIFF serverim: %s"
+msgstr "Neizdevās savienoties ar %s: %s"
 
 #: src/amailbox.cc:334
-#, fuzzy, c-format
+#, c-format
 msgid "Failed to find %s command"
-msgstr "Neizdevās palaist %s: %s"
+msgstr "Neizdevās atrast komandu %s"
 
 #: src/amailbox.cc:363 src/wmmenu.cc:467 src/wmmenu.cc:484 src/yapp.cc:437
-#, fuzzy, c-format
+#, c-format
 msgid "Failed to execute %s"
-msgstr "Nevarēju atvērt %s: %s"
+msgstr "Neizdevās izpildīt %s"
 
 #: src/amailbox.cc:447
 #, c-format
 msgid "Write to socket failed: %s"
-msgstr ""
+msgstr "Rakstīšana ligzdā neizdevās: %s"
 
 #: src/amailbox.cc:694
 #, c-format
 msgid "Using MailBox \"%s\"\n"
-msgstr "Lietojam pasta kastīti \"%s\"\n"
+msgstr "Lieto pastkasti „%s”\n"
 
 #: src/amailbox.cc:801
 msgid "Suspended"
-msgstr ""
+msgstr "Apturēts"
 
 #: src/amailbox.cc:805
 msgid "Error checking mailbox."
-msgstr "Kļūda pārbaudot pasta kastīti."
+msgstr "Pārbaudot pastkasti, radās kļūda."
 
 #: src/amailbox.cc:812
-#, fuzzy, c-format
+#, c-format
 msgid "%ld mail message, %ld unread."
-msgstr "%ld pasta ziņojums."
+msgstr "%ld vēstule, nelasītas: %ld."
 
 #: src/amailbox.cc:813
-#, fuzzy, c-format
+#, c-format
 msgid "%ld mail messages, %ld unread."
-msgstr "%ld pasta ziņojumi."
+msgstr "%ld vēstules, nelasītas: %ld."
 
 #: src/amailbox.cc:819
 #, c-format
 msgid "%ld mail message."
-msgstr "%ld pasta ziņojums."
+msgstr "%ld vēstule."
 
 #: src/amailbox.cc:820
 #, c-format
 msgid "%ld mail messages."
-msgstr "%ld pasta ziņojumi."
+msgstr "%ld vēstules."
 
 #: src/amailbox.cc:961
 msgid "MAIL"
-msgstr ""
+msgstr "PASTS"
 
 #: src/amailbox.cc:963
 msgid "_Check"
-msgstr ""
+msgstr "_Pārbaudīt"
 
 #: src/amailbox.cc:965
 msgid "_Suspend"
-msgstr ""
+msgstr "_Apturēt"
 
 #: src/amemstatus.cc:188
 msgid "GB"
-msgstr ""
+msgstr "GB"
 
 #: src/amemstatus.cc:193
 msgid "MB"
-msgstr ""
+msgstr "MB"
 
 #: src/amemstatus.cc:198
 msgid "kB"
-msgstr ""
+msgstr "kB"
 
 #: src/amemstatus.cc:202
 msgid "bytes"
-msgstr ""
+msgstr "baiti"
 
 #: src/amemstatus.cc:222
 msgid "Memory Total: "
-msgstr ""
+msgstr "Atmiņa kopā: "
 
 #: src/amemstatus.cc:223
 msgid "Free: "
-msgstr ""
+msgstr "Brīva: "
 
 #: src/amemstatus.cc:224
 msgid "Cached: "
-msgstr ""
+msgstr "Kešatmiņa: "
 
 #: src/amemstatus.cc:225
 msgid "Buffers: "
-msgstr ""
+msgstr "Buferi: "
 
 #: src/amemstatus.cc:226
 msgid "User: "
-msgstr ""
+msgstr "Lietotāja: "
 
 #: src/amemstatus.cc:301
 msgid "MEM"
-msgstr ""
+msgstr "ATM."
 
 #: src/apppstatus.cc:268
-#, fuzzy, c-format
+#, c-format
 msgid ""
 "Interface %s:\n"
 "  Current rate (in/out):\t%li %s/%li %s\n"
@@ -317,33 +325,31 @@ msgid ""
 "  Transferred (in/out):\t%lli %s/%lli %s\n"
 "  Online time:\t%ld:%02ld:%02ld%s%s"
 msgstr ""
-"Interfeiss %s:\n"
-"  Tekošais ātrums (ienākošie/izejošie):\t%li %s/%li %s\n"
-"  Tekošais vidējais (ienākošie/izejošie):\t%lli %s/%lli %s\n"
-"  Pārsūtīts (ienākošie/izejošie):\t%lli %s/%lli %s\n"
-"  Tiešsaites ilgums:\t%ld:%02ld:%02ld%s%s"
+"Saskarne %s:\n"
+"  Pašreizējais ātrums (ienākošais/izejošais):\t%li %s/%li %s\n"
+"  Pašreizējais vidējais (ienākošais/izejošais):\t%lli %s/%lli %s\n"
+"  Pārsūtīts (saņemts/nosūtīts):\t%lli %s/%lli %s\n"
+"  Tiešsaistes laiks:\t%ld:%02ld:%02ld%s%s"
 
 #: src/apppstatus.cc:284
-#, fuzzy
 msgid "disconnected"
-msgstr "tika gaidīts ikonas nosaukums"
+msgstr "atvienots"
 
 #: src/apppstatus.cc:284
-#, fuzzy
 msgid "down"
-msgstr "Atritināt"
+msgstr "nedarbojas"
 
 #: src/apppstatus.cc:705
 msgid "NET"
-msgstr ""
+msgstr "TĪKLS"
 
 #: src/aworkspaces.cc:687 src/wmstatus.cc:204
 msgid "Workspace: "
-msgstr "Darba vide:"
+msgstr "Darba vieta: "
 
 #: src/decorate.cc:129
 msgid "Tabs"
-msgstr ""
+msgstr "Cilnes"
 
 #: src/fdomenu.cc:976
 msgid ""
@@ -379,6 +385,37 @@ msgid ""
 "This program also listens to environment variables defined by\n"
 "the XDG Base Directory Specification:\n"
 msgstr ""
+"LIETOŠANA: icewm-menu-fdo [OPCIJAS] [DATNE]\n"
+"OPCIJAS:\n"
+"-g, --generic\t\tIekavās pievienot programmu GenericName\n"
+"-o, --output=DATNE\tRakstīt izvadi DATNĒ\n"
+"-t, --terminal=NOSAUKUMS\tLietot termināli NOSAUKUMS, kam ir „-e”\n"
+"-s, --no-lone-app\tPārvietot atsevišķus elementus uz augstāko izvēlni\n"
+"-S, --no-lone-hint\tKā -s, bet pievienot sākotnējās apakšizvēlnes nosaukumu\n"
+"-d, --deadline-apps=N\tPēc N ms beigt ielādēt lietotņu informāciju\n"
+"-D, --deadline-all=N\tPēc N ms beigt visu ielādi un parādīt jau iegūto\n"
+"-m, --match=RAKSTS\t\tRādīt tikai lietotnes, kuru nosaukumā ir RAKSTS\n"
+"-M, --imatch=RAKSTS\tKā --match, bet neievērojot burtu reģistru\n"
+"-L, --limit-max-len=N\tApgriezt lietotņu nosaukumus līdz garumam N, "
+"pievienot ...\n"
+"--seps  \tRādīt atdalītājus pirms un pēc satura\n"
+"--sep-before\tRādīt atdalītāju pirms satura\n"
+"--sep-after\tRādīt atdalītāju tikai pēc satura\n"
+"--no-sep-others\tNovecojusi, nekā nedara\n"
+"--no-sub-cats\tBez papildu apakškategorijām, tikai viens izvēlņu līmenis\n"
+"--flat\t\tRādīt visas lietotnes vienā līmenī ar kategoriju norādēm\n"
+"--flat-sep=VIRKNE\tKategoriju atdalītājs režīmā --flat (noklusējums: „ / ”)\n"
+"--match-sec\tAttiecināt --match vai --imatch uz lietotnēm UN sadaļām\n"
+"--match-osec\tAttiecināt --match vai --imatch tikai uz sadaļām\n"
+"--orig-comment\tRādīt avota .desktop datni kā komentāru\n"
+"-C, --copying\tParādīt autortiesību informāciju\n"
+"-V, --version\tParādīt versijas informāciju\n"
+"-h, --help\tParādīt šo lietošanas informāciju un iziet.\n"
+"\n"
+"DATNE\tJebkura .desktop datne, kuras lietotnes Exec komandu palaist.\n"
+"\n"
+"Šī programma ņem vērā arī vides mainīgos, kas noteikti\n"
+"XDG bāzes direktoriju specifikācijā:\n"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: An audio application
 #: src/fdomenu.cc:1163 src/fdospecgen.h:64 src/fdospecgen.h:72
@@ -386,47 +423,46 @@ msgstr ""
 #: src/fdospecgen.h:614 src/fdospecgen.h:830 src/fdospecgen.h:884
 #: src/fdospecgen.h:1090
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 #: src/fdomenu.cc:1164
 msgid "Zarathustra"
-msgstr ""
+msgstr "Zaratustra"
 
 #: src/fdomenu.cc:1260
 msgid "System too slow! Failed to load menu content!"
-msgstr ""
+msgstr "Sistēma ir pārāk lēna! Neizdevās ielādēt izvēlnes saturu!"
 
 #: src/fdomenu.cc:1263
 msgid "Please push HERE and retry after some seconds."
-msgstr ""
+msgstr "Nospiediet ŠEIT un pēc dažām sekundēm mēģiniet vēlreiz."
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A tool to manage printers
 #: src/fdospecgen.h:24
 msgid "Printing"
-msgstr ""
+msgstr "Drukāšana"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Settings applications
 #: src/fdospecgen.h:26 src/fdospecgen.h:30 src/fdospecgen.h:176
 #: src/fdospecgen.h:434 src/fdospecgen.h:620 src/fdospecgen.h:800
 #: src/fdospecgen.h:938 src/fdospecgen.h:1126
-#, fuzzy
 msgid "Settings"
-msgstr "_Darbavirsma"
+msgstr "Iestatījumi"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A tool to manage hardware components, like sound cards, video cards or printers
 #: src/fdospecgen.h:28 src/fdospecgen.h:618
 msgid "HardwareSettings"
-msgstr ""
+msgstr "Aparatūras iestatījumi"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A tool to manage compressed data/archives
 #: src/fdospecgen.h:38
 msgid "Compression"
-msgstr ""
+msgstr "Saspiešana"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A tool to archive/backup data
 #: src/fdospecgen.h:40 src/fdospecgen.h:216
 msgid "Archiving"
-msgstr ""
+msgstr "Arhivēšana"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Small utility application, "Accessories"
 #: src/fdospecgen.h:42 src/fdospecgen.h:50 src/fdospecgen.h:182
@@ -435,39 +471,39 @@ msgstr ""
 #: src/fdospecgen.h:1016 src/fdospecgen.h:1028 src/fdospecgen.h:1034
 #: src/fdospecgen.h:1134
 msgid "Utility"
-msgstr ""
+msgstr "Utilītas"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A dictionary
 #: src/fdospecgen.h:46 src/fdospecgen.h:444
 msgid "Dictionary"
-msgstr ""
+msgstr "Vārdnīcas"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A text tool utility
 #: src/fdospecgen.h:48 src/fdospecgen.h:1032
 msgid "TextTools"
-msgstr ""
+msgstr "Teksta rīki"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A file manager
 #: src/fdospecgen.h:54
 msgid "FileManager"
-msgstr ""
+msgstr "Datņu pārvaldnieki"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A file tool utility
 #: src/fdospecgen.h:56 src/fdospecgen.h:528 src/fdospecgen.h:534
 msgid "FileTools"
-msgstr ""
+msgstr "Datņu rīki"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: System application, "System Tools" such as say a log viewer or network monitor
 #: src/fdospecgen.h:58 src/fdospecgen.h:506 src/fdospecgen.h:536
 #: src/fdospecgen.h:548 src/fdospecgen.h:758 src/fdospecgen.h:944
 #: src/fdospecgen.h:1022 src/fdospecgen.h:1130
 msgid "System"
-msgstr ""
+msgstr "Sistēma"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: An app related to MIDI
 #: src/fdospecgen.h:62
 msgid "Midi"
-msgstr ""
+msgstr "MIDI"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Application for presenting, creating, or processing multimedia (audio/video)
 #: src/fdospecgen.h:66 src/fdospecgen.h:74 src/fdospecgen.h:130
@@ -475,23 +511,23 @@ msgstr ""
 #: src/fdospecgen.h:422 src/fdospecgen.h:452 src/fdospecgen.h:770
 #: src/fdospecgen.h:842 src/fdospecgen.h:896 src/fdospecgen.h:1094
 msgid "AudioVideo"
-msgstr ""
+msgstr "Audio un video"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Just a mixer
 #: src/fdospecgen.h:70
 msgid "Mixer"
-msgstr ""
+msgstr "Mikseri"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Numerical analysis software
 #: src/fdospecgen.h:78 src/fdospecgen.h:86
 msgid "NumericalAnalysis"
-msgstr ""
+msgstr "Skaitliskā analīze"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Math software
 #: src/fdospecgen.h:80 src/fdospecgen.h:88 src/fdospecgen.h:732
 #: src/fdospecgen.h:738
 msgid "Math"
-msgstr ""
+msgstr "Matemātika"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Educational software
 #: src/fdospecgen.h:82 src/fdospecgen.h:106 src/fdospecgen.h:224
@@ -505,7 +541,7 @@ msgstr ""
 #: src/fdospecgen.h:818 src/fdospecgen.h:914 src/fdospecgen.h:962
 #: src/fdospecgen.h:980 src/fdospecgen.h:1102
 msgid "Education"
-msgstr ""
+msgstr "Izglītība"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Scientific software
 #: src/fdospecgen.h:90 src/fdospecgen.h:114 src/fdospecgen.h:230
@@ -519,17 +555,17 @@ msgstr ""
 #: src/fdospecgen.h:920 src/fdospecgen.h:968 src/fdospecgen.h:986
 #: src/fdospecgen.h:1122
 msgid "Science"
-msgstr ""
+msgstr "Zinātne"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Optical character recognition application
 #: src/fdospecgen.h:94
 msgid "OCR"
-msgstr ""
+msgstr "OCR"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Tool to scan a file/text
 #: src/fdospecgen.h:96 src/fdospecgen.h:930
 msgid "Scanning"
-msgstr ""
+msgstr "Skenēšana"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Application for viewing, creating, or processing graphics
 #: src/fdospecgen.h:98 src/fdospecgen.h:122 src/fdospecgen.h:154
@@ -537,70 +573,69 @@ msgstr ""
 #: src/fdospecgen.h:872 src/fdospecgen.h:932 src/fdospecgen.h:1052
 #: src/fdospecgen.h:1110
 msgid "Graphics"
-msgstr ""
+msgstr "Grafika"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Parallel computing software
 #: src/fdospecgen.h:102 src/fdospecgen.h:110
 msgid "ParallelComputing"
-msgstr ""
+msgstr "Paralēlā skaitļošana"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Computer Science software
 #: src/fdospecgen.h:104 src/fdospecgen.h:112 src/fdospecgen.h:354
 #: src/fdospecgen.h:360
 msgid "ComputerScience"
-msgstr ""
+msgstr "Datorzinātne"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Application for viewing, creating, or processing raster (bitmap) graphics
 #: src/fdospecgen.h:118
 msgid "RasterGraphics"
-msgstr ""
+msgstr "Rastra grafika"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: 2D based graphical application
 #: src/fdospecgen.h:120 src/fdospecgen.h:152 src/fdospecgen.h:162
 msgid "2DGraphics"
-msgstr ""
+msgstr "2D grafika"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A sequencer
 #: src/fdospecgen.h:126
 msgid "Sequencer"
-msgstr ""
+msgstr "Sekvenceri"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A TV application
 #: src/fdospecgen.h:134
 msgid "TV"
-msgstr ""
+msgstr "TV"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A video application
 #: src/fdospecgen.h:136 src/fdospecgen.h:266 src/fdospecgen.h:836
 #: src/fdospecgen.h:890 src/fdospecgen.h:1138
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A tuner
 #: src/fdospecgen.h:142
 msgid "Tuner"
-msgstr ""
+msgstr "Uztvērēji"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Application for viewing, creating, or processing vector graphics
 #: src/fdospecgen.h:150
 msgid "VectorGraphics"
-msgstr ""
+msgstr "Vektorgrafika"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Application for viewing, creating, or processing 3-D graphics
 #: src/fdospecgen.h:168
 msgid "3DGraphics"
-msgstr ""
+msgstr "3D grafika"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Accessibility
 #: src/fdospecgen.h:174 src/fdospecgen.h:180
 msgid "Accessibility"
-msgstr ""
+msgstr "Pieejamība"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: An action game
 #: src/fdospecgen.h:186
-#, fuzzy
 msgid "ActionGame"
-msgstr "Tā pati spēle"
+msgstr "Asa sižeta spēles"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A game
 #: src/fdospecgen.h:188 src/fdospecgen.h:200 src/fdospecgen.h:212
@@ -608,72 +643,68 @@ msgstr "Tā pati spēle"
 #: src/fdospecgen.h:512 src/fdospecgen.h:680 src/fdospecgen.h:710
 #: src/fdospecgen.h:926 src/fdospecgen.h:950 src/fdospecgen.h:956
 #: src/fdospecgen.h:992 src/fdospecgen.h:1004 src/fdospecgen.h:1106
-#, fuzzy
 msgid "Game"
-msgstr "Tā pati spēle"
+msgstr "Spēles"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Application handles adult or explicit material
 #: src/fdospecgen.h:192
 msgid "Adult"
-msgstr ""
+msgstr "Pieaugušajiem"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Adventure style game
 #: src/fdospecgen.h:198
-#, fuzzy
 msgid "AdventureGame"
-msgstr "Tā pati spēle"
+msgstr "Piedzīvojumu spēles"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A simple amusement
 #: src/fdospecgen.h:204
 msgid "Amusement"
-msgstr ""
+msgstr "Izklaide"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Arcade style game
 #: src/fdospecgen.h:210
-#, fuzzy
 msgid "ArcadeGame"
-msgstr "Tā pati spēle"
+msgstr "Arkādes spēles"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Software to teach arts
 #: src/fdospecgen.h:222 src/fdospecgen.h:228
 msgid "Art"
-msgstr ""
+msgstr "Māksla"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Artificial Intelligence software
 #: src/fdospecgen.h:234 src/fdospecgen.h:240
 msgid "Artificialtelligence"
-msgstr ""
+msgstr "Mākslīgais intelekts"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Astronomy software
 #: src/fdospecgen.h:246 src/fdospecgen.h:252
 msgid "Astronomy"
-msgstr ""
+msgstr "Astronomija"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Application to edit audio/video files
 #: src/fdospecgen.h:258 src/fdospecgen.h:264 src/fdospecgen.h:270
 msgid "AudioVideoEditing"
-msgstr ""
+msgstr "Audio un video rediģēšana"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Biology software
 #: src/fdospecgen.h:276 src/fdospecgen.h:282
 msgid "Biology"
-msgstr ""
+msgstr "Bioloģija"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Falling blocks game
 #: src/fdospecgen.h:288
 msgid "BlocksGame"
-msgstr ""
+msgstr "Klucīšu spēles"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A board game
 #: src/fdospecgen.h:294
-#, fuzzy
 msgid "BoardGame"
-msgstr "Tā pati spēle"
+msgstr "Galda spēles"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A tool to build applications
 #: src/fdospecgen.h:300
 msgid "Building"
-msgstr ""
+msgstr "Būvēšana"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: An application for development
 #: src/fdospecgen.h:302 src/fdospecgen.h:416 src/fdospecgen.h:428
@@ -681,17 +712,17 @@ msgstr ""
 #: src/fdospecgen.h:866 src/fdospecgen.h:908 src/fdospecgen.h:1040
 #: src/fdospecgen.h:1076 src/fdospecgen.h:1098
 msgid "Development"
-msgstr ""
+msgstr "Izstrāde"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A calculator
 #: src/fdospecgen.h:306
 msgid "Calculator"
-msgstr ""
+msgstr "Kalkulatori"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Calendar application
 #: src/fdospecgen.h:312
 msgid "Calendar"
-msgstr ""
+msgstr "Kalendāri"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: An office type application
 #: src/fdospecgen.h:314 src/fdospecgen.h:326 src/fdospecgen.h:386
@@ -701,23 +732,22 @@ msgstr ""
 #: src/fdospecgen.h:878 src/fdospecgen.h:998 src/fdospecgen.h:1058
 #: src/fdospecgen.h:1082 src/fdospecgen.h:1118
 msgid "Office"
-msgstr ""
+msgstr "Birojs"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A card game
 #: src/fdospecgen.h:318
-#, fuzzy
 msgid "CardGame"
-msgstr "Tā pati spēle"
+msgstr "Kāršu spēles"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Chart application
 #: src/fdospecgen.h:324
 msgid "Chart"
-msgstr ""
+msgstr "Diagrammas"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A chat client
 #: src/fdospecgen.h:330
 msgid "Chat"
-msgstr ""
+msgstr "Tērzēšana"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Network application such as a web browser
 #: src/fdospecgen.h:332 src/fdospecgen.h:440 src/fdospecgen.h:500
@@ -727,399 +757,392 @@ msgstr ""
 #: src/fdospecgen.h:1010 src/fdospecgen.h:1046 src/fdospecgen.h:1064
 #: src/fdospecgen.h:1070 src/fdospecgen.h:1114
 msgid "Network"
-msgstr ""
+msgstr "Tīkls"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Chemistry software
 #: src/fdospecgen.h:336 src/fdospecgen.h:342
 msgid "Chemistry"
-msgstr ""
+msgstr "Ķīmija"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A clock application/applet
 #: src/fdospecgen.h:348
 msgid "Clock"
-msgstr ""
+msgstr "Pulksteņi"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Application that only works inside a terminal (text-based or command line application)
 #: src/fdospecgen.h:366
 msgid "ConsoleOnly"
-msgstr ""
+msgstr "Tikai konsolei"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside:  
 #: src/fdospecgen.h:372 src/fdospecgen.h:378
 msgid "Construction"
-msgstr ""
+msgstr "Celtniecība"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: E.g. an address book
 #: src/fdospecgen.h:384
 msgid "ContactManagement"
-msgstr ""
+msgstr "Kontaktpersonu pārvaldība"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Important application, core to the desktop such as a file manager or a help browser
 #: src/fdospecgen.h:390
 msgid "Core"
-msgstr ""
+msgstr "Pamatlietotnes"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Data visualization software
 #: src/fdospecgen.h:396 src/fdospecgen.h:402
 msgid "DataVisualization"
-msgstr ""
+msgstr "Datu vizualizācija"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Application to manage a database
 #: src/fdospecgen.h:408 src/fdospecgen.h:414 src/fdospecgen.h:420
 msgid "Database"
-msgstr ""
+msgstr "Datubāzes"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A tool to debug applications
 #: src/fdospecgen.h:426
 msgid "Debugger"
-msgstr ""
+msgstr "Atkļūdotāji"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Configuration tool for the GUI
 #: src/fdospecgen.h:432
-#, fuzzy
 msgid "DesktopSettings"
-msgstr "_Darbavirsma"
+msgstr "Darbvirsmas iestatījumi"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A dial-up program
 #: src/fdospecgen.h:438
 msgid "Dialup"
-msgstr ""
+msgstr "Iezvanpieeja"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Application to burn a disc
 #: src/fdospecgen.h:450
 msgid "DiscBurning"
-msgstr ""
+msgstr "Disku ierakstīšana"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Help or documentation
 #: src/fdospecgen.h:456
 msgid "Documentation"
-msgstr ""
+msgstr "Dokumentācija"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Economy software
 #: src/fdospecgen.h:462 src/fdospecgen.h:468
 msgid "Economy"
-msgstr ""
+msgstr "Ekonomika"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Electricity software
 #: src/fdospecgen.h:474 src/fdospecgen.h:480
 msgid "Electricity"
-msgstr ""
+msgstr "Elektrība"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Electronics software, e.g. a circuit designer
 #: src/fdospecgen.h:486
 msgid "Electronics"
-msgstr ""
+msgstr "Elektronika"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Email application
 #: src/fdospecgen.h:492 src/fdospecgen.h:498
 msgid "Email"
-msgstr ""
+msgstr "E-pasts"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Emulator of another platform, such as a DOS emulator
 #: src/fdospecgen.h:504 src/fdospecgen.h:510
 msgid "Emulator"
-msgstr ""
+msgstr "Emulatori"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Engineering software, e.g. CAD programs
 #: src/fdospecgen.h:516
 msgid "Engineering"
-msgstr ""
+msgstr "Inženierija"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: RSS, podcast and other subscription based contents
 #: src/fdospecgen.h:522
 msgid "Feed"
-msgstr ""
+msgstr "Plūsmas"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Tools like FTP or P2P programs
 #: src/fdospecgen.h:540
 msgid "FileTransfer"
-msgstr ""
+msgstr "Datņu pārsūtīšana"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A file system tool
 #: src/fdospecgen.h:546
 msgid "Filesystem"
-msgstr ""
+msgstr "Datņu sistēmas"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Application to manage your finance
 #: src/fdospecgen.h:552
-#, fuzzy
 msgid "Finance"
-msgstr "Atcelt"
+msgstr "Finanses"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A flowchart application
 #: src/fdospecgen.h:558
 msgid "FlowChart"
-msgstr ""
+msgstr "Blokshēmas"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A GUI designer application
 #: src/fdospecgen.h:564
 msgid "GUIDesigner"
-msgstr ""
+msgstr "Lietotāja saskarnes izstrāde"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Geography software
 #: src/fdospecgen.h:570 src/fdospecgen.h:576
 msgid "Geography"
-msgstr ""
+msgstr "Ģeogrāfija"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Geology software
 #: src/fdospecgen.h:582 src/fdospecgen.h:588
 msgid "Geology"
-msgstr ""
+msgstr "Ģeoloģija"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Geoscience software, GIS
 #: src/fdospecgen.h:594 src/fdospecgen.h:600
 msgid "Geoscience"
-msgstr ""
+msgstr "Ģeozinātnes"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: HAM radio software
 #: src/fdospecgen.h:606 src/fdospecgen.h:612
 msgid "HamRadio"
-msgstr ""
+msgstr "Radioamatieriem"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: History software
 #: src/fdospecgen.h:624 src/fdospecgen.h:630
 msgid "History"
-msgstr ""
+msgstr "Vēsture"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Software for philosophy, psychology and other humanities
 #: src/fdospecgen.h:636 src/fdospecgen.h:642
 msgid "Humanities"
-msgstr ""
+msgstr "Humanitārās zinātnes"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: IDE application
 #: src/fdospecgen.h:648
 msgid "IDE"
-msgstr ""
+msgstr "IDE"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: An IRC client
 #: src/fdospecgen.h:654
 msgid "IRCClient"
-msgstr ""
+msgstr "IRC klienti"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Image Processing software
 #: src/fdospecgen.h:660 src/fdospecgen.h:666
-#, fuzzy
 msgid "ImageProcessing"
-msgstr "Aizvēr_t procesu"
+msgstr "Attēlu apstrāde"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: An instant messaging client
 #: src/fdospecgen.h:672
 msgid "InstantMessaging"
-msgstr ""
+msgstr "Tūlītējā ziņojumapmaiņa"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A game for kids
 #: src/fdospecgen.h:678
-#, fuzzy
 msgid "KidsGame"
-msgstr "Tā pati spēle"
+msgstr "Bērnu spēles"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Software to learn foreign languages
 #: src/fdospecgen.h:684 src/fdospecgen.h:690
 msgid "Languages"
-msgstr ""
+msgstr "Valodas"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Literature software
 #: src/fdospecgen.h:696 src/fdospecgen.h:702
 msgid "Literature"
-msgstr ""
+msgstr "Literatūra"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Logic games like puzzles, etc
 #: src/fdospecgen.h:708
-#, fuzzy
 msgid "LogicGame"
-msgstr "Tā pati spēle"
+msgstr "Loģikas spēles"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Software for viewing maps, navigation, mapping, GPS
 #: src/fdospecgen.h:714 src/fdospecgen.h:720 src/fdospecgen.h:726
 msgid "Maps"
-msgstr ""
+msgstr "Kartes"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Medical software
 #: src/fdospecgen.h:744 src/fdospecgen.h:750
 msgid "MedicalSoftware"
-msgstr ""
+msgstr "Medicīnas programmatūra"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Monitor application/applet that monitors some resource or activity
 #: src/fdospecgen.h:756 src/fdospecgen.h:762
 msgid "Monitor"
-msgstr ""
+msgstr "Pārraudzība"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Musical software
 #: src/fdospecgen.h:768 src/fdospecgen.h:774
 msgid "Music"
-msgstr ""
+msgstr "Mūzika"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A news reader or a news ticker
 #: src/fdospecgen.h:780
 msgid "News"
-msgstr ""
+msgstr "Ziņas"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A P2P program
 #: src/fdospecgen.h:786
 msgid "P2P"
-msgstr ""
+msgstr "P2P"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Tool to manage your PDA
 #: src/fdospecgen.h:792
 msgid "PDA"
-msgstr ""
+msgstr "Plaukstdatori"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A package manager application
 #: src/fdospecgen.h:798
 msgid "PackageManager"
-msgstr ""
+msgstr "Pakotņu pārvaldnieki"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Camera tools, etc.
 #: src/fdospecgen.h:804 src/fdospecgen.h:810
 msgid "Photography"
-msgstr ""
+msgstr "Fotografēšana"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Physics software
 #: src/fdospecgen.h:816 src/fdospecgen.h:822
 msgid "Physics"
-msgstr ""
+msgstr "Fizika"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Application to play audio/video files
 #: src/fdospecgen.h:828 src/fdospecgen.h:834 src/fdospecgen.h:840
 msgid "Player"
-msgstr ""
+msgstr "Atskaņotāji"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Presentation software
 #: src/fdospecgen.h:846
 msgid "Presentation"
-msgstr ""
+msgstr "Prezentācijas"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A profiling tool
 #: src/fdospecgen.h:852
 msgid "Profiling"
-msgstr ""
+msgstr "Profilēšana"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Project management application
 #: src/fdospecgen.h:858 src/fdospecgen.h:864
 msgid "ProjectManagement"
-msgstr ""
+msgstr "Projektu pārvaldība"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Desktop Publishing applications and Color Management tools
 #: src/fdospecgen.h:870 src/fdospecgen.h:876
 msgid "Publishing"
-msgstr ""
+msgstr "Publicēšana"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Application to record audio/video files
 #: src/fdospecgen.h:882 src/fdospecgen.h:888 src/fdospecgen.h:894
 msgid "Recorder"
-msgstr ""
+msgstr "Ierakstītāji"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A tool to remotely manage your PC
 #: src/fdospecgen.h:900
 msgid "RemoteAccess"
-msgstr ""
+msgstr "Attālā piekļuve"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Applications like cvs or subversion
 #: src/fdospecgen.h:906
 msgid "RevisionControl"
-msgstr ""
+msgstr "Versiju kontrole"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Robotics software
 #: src/fdospecgen.h:912 src/fdospecgen.h:918
 msgid "Robotics"
-msgstr ""
+msgstr "Robotika"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A role playing game
 #: src/fdospecgen.h:924
 msgid "RolePlaying"
-msgstr ""
+msgstr "Lomu spēles"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A security tool
 #: src/fdospecgen.h:936 src/fdospecgen.h:942
 msgid "Security"
-msgstr ""
+msgstr "Drošība"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A shooter game
 #: src/fdospecgen.h:948
 msgid "Shooter"
-msgstr ""
+msgstr "Šaušanas spēles"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A simulation game
 #: src/fdospecgen.h:954
 msgid "Simulation"
-msgstr ""
+msgstr "Simulācija"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Religious and spiritual software, theology
 #: src/fdospecgen.h:960 src/fdospecgen.h:966 src/fdospecgen.h:972
 msgid "Spirituality"
-msgstr ""
+msgstr "Garīgums"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Sports software
 #: src/fdospecgen.h:978 src/fdospecgen.h:984
 msgid "Sports"
-msgstr ""
+msgstr "Sports"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A sports game
 #: src/fdospecgen.h:990
-#, fuzzy
 msgid "SportsGame"
-msgstr "Tā pati spēle"
+msgstr "Sporta spēles"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A spreadsheet
 #: src/fdospecgen.h:996
 msgid "Spreadsheet"
-msgstr ""
+msgstr "Izklājlapas"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A strategy game
 #: src/fdospecgen.h:1002
-#, fuzzy
 msgid "StrategyGame"
-msgstr "Tā pati spēle"
+msgstr "Stratēģijas spēles"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Telephony via PC
 #: src/fdospecgen.h:1008
 msgid "Telephony"
-msgstr ""
+msgstr "Telefonija"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Telephony tools, to dial a number, manage PBX, ...
 #: src/fdospecgen.h:1014
 msgid "TelephonyTools"
-msgstr ""
+msgstr "Telefonijas rīki"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A terminal emulator application
 #: src/fdospecgen.h:1020
 msgid "TerminalEmulator"
-msgstr ""
+msgstr "Termināļa emulatori"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A text editor
 #: src/fdospecgen.h:1026
 msgid "TextEditor"
-msgstr ""
+msgstr "Teksta redaktori"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A translation tool
 #: src/fdospecgen.h:1038
 msgid "Translation"
-msgstr ""
+msgstr "Tulkošana"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Video Conference software
 #: src/fdospecgen.h:1044
 msgid "VideoConference"
-msgstr ""
+msgstr "Videokonferences"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Tool to view e.g. a graphic or pdf file
 #: src/fdospecgen.h:1050 src/fdospecgen.h:1056
 msgid "Viewer"
-msgstr ""
+msgstr "Skatītāji"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A web browser
 #: src/fdospecgen.h:1062
 msgid "WebBrowser"
-msgstr ""
+msgstr "Tīmekļa pārlūki"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A tool for web developers
 #: src/fdospecgen.h:1068 src/fdospecgen.h:1074
 msgid "WebDevelopment"
-msgstr ""
+msgstr "Tīmekļa izstrāde"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: A word processor
 #: src/fdospecgen.h:1080
 msgid "WordProcessor"
-msgstr ""
+msgstr "Tekstapstrāde"
 
 #: src/icehelp.cc:1348
 msgid "Back"
@@ -1155,33 +1178,31 @@ msgstr "Alfabētiskais rādītājs"
 
 #: src/icehelp.cc:1359
 msgid "Find..."
-msgstr ""
+msgstr "Meklēt…"
 
 #: src/icehelp.cc:1359
-#, fuzzy
 msgid "Ctrl+F"
-msgstr "Ctrl+Q"
+msgstr "Ctrl+F"
 
 #: src/icehelp.cc:1360
 msgid "Find next"
-msgstr ""
+msgstr "Meklēt nākamo"
 
 #: src/icehelp.cc:1360
 msgid "F3"
-msgstr ""
+msgstr "F3"
 
 #: src/icehelp.cc:1362
 msgid "Open in Browser"
-msgstr ""
+msgstr "Atvērt pārlūkā"
 
 #: src/icehelp.cc:1362
-#, fuzzy
 msgid "Ctrl+B"
-msgstr "Ctrl+Q"
+msgstr "Ctrl+B"
 
 #: src/icehelp.cc:1364
 msgid "Reload"
-msgstr ""
+msgstr "Pārlādēt"
 
 #: src/icehelp.cc:1364 src/icesame.cc:60
 msgid "Ctrl+R"
@@ -1197,42 +1218,39 @@ msgstr "Ctrl+Q"
 
 #: src/icehelp.cc:1370
 msgid "Icewm(1)"
-msgstr ""
+msgstr "Icewm(1)"
 
 #: src/icehelp.cc:1370
-#, fuzzy
 msgid "Ctrl+I"
-msgstr "Ctrl+Q"
+msgstr "Ctrl+I"
 
 #: src/icehelp.cc:1372
 msgid "Icewmbg(1)"
-msgstr ""
+msgstr "Icewmbg(1)"
 
 #: src/icehelp.cc:1374
 msgid "Icesound(1)"
-msgstr ""
+msgstr "Icesound(1)"
 
 #: src/icehelp.cc:1376
 msgid "FAQ"
-msgstr ""
+msgstr "BUJ"
 
 #: src/icehelp.cc:1378
 msgid "Manual"
-msgstr ""
+msgstr "Rokasgrāmata"
 
 #: src/icehelp.cc:1378
-#, fuzzy
 msgid "Ctrl+M"
-msgstr "Ctrl+Q"
+msgstr "Ctrl+M"
 
 #: src/icehelp.cc:1380
 msgid "Support"
-msgstr ""
+msgstr "Atbalsts"
 
 #: src/icehelp.cc:1382
-#, fuzzy
 msgid "Theme Howto"
-msgstr "Tēmas autors:"
+msgstr "Motīvu pamācība"
 
 #: src/icehelp.cc:1382 src/iceview.cc:60
 msgid "Ctrl+T"
@@ -1240,7 +1258,7 @@ msgstr "Ctrl+T"
 
 #: src/icehelp.cc:1384
 msgid "Website"
-msgstr ""
+msgstr "Tīmekļa vietne"
 
 #: src/icehelp.cc:1384 src/iceview.cc:61
 msgid "Ctrl+W"
@@ -1248,7 +1266,7 @@ msgstr "Ctrl+W"
 
 #: src/icehelp.cc:1386
 msgid "Github"
-msgstr ""
+msgstr "Github"
 
 #: src/icehelp.cc:1390 src/yinputline.cc:43
 msgid "Ctrl+X"
@@ -1259,45 +1277,43 @@ msgid "Ctrl+V"
 msgstr "Ctrl+V"
 
 #: src/icehelp.cc:2204
-#, fuzzy
 msgid "Unsupported protocol."
-msgstr "Neatbalstīts interfeiss: %s."
+msgstr "Neatbalstīts protokols."
 
 #: src/icehelp.cc:2283
 #, c-format
 msgid "Invalid path: %s\n"
-msgstr "Kļūdains ceļš: %s\n"
+msgstr "Nederīgs ceļš: %s\n"
 
 #: src/icehelp.cc:2307
 msgid "Path does not refer to a file."
-msgstr ""
+msgstr "Ceļš nenorāda uz datni."
 
 #: src/icehelp.cc:2312
 msgid "Failed to open file for reading."
-msgstr ""
+msgstr "Neizdevās atvērt datni lasīšanai."
 
 #: src/icehelp.cc:2341
-#, fuzzy
 msgid "Failed to create a temporary file"
-msgstr "Neizdevās izveidot anonīmo programmkanālu: %s"
+msgstr "Neizdevās izveidot pagaidu datni"
 
 #: src/icehelp.cc:2431
 #, c-format
 msgid "Failed to execute system(%s) (%d)"
-msgstr ""
+msgstr "Neizdevās izpildīt system(%s) (%d)"
 
 #: src/icehelp.cc:2453
-#, fuzzy, c-format
+#, c-format
 msgid "Failed to decompress %s"
-msgstr "Nevarēju atvērt %s: %s"
+msgstr "Neizdevās atspiest %s"
 
 #: src/icehelp.cc:2461
 msgid "Could not locate curl or wget in PATH"
-msgstr ""
+msgstr "Neizdevās atrast curl vai wget direktorijās PATH"
 
 #: src/icehelp.cc:2465
 msgid "Unsafe characters in URL"
-msgstr ""
+msgstr "URL ir nedrošas rakstzīmes"
 
 #: src/icehelp.cc:2502
 #, c-format
@@ -1336,11 +1352,44 @@ msgid ""
 "%s\n"
 "\n"
 msgstr ""
+"Lietošana: %s [OPCIJAS] [ DATNE | URL ]\n"
+"\n"
+"IceHelp ir ļoti vienkāršs HTML pārlūks logu pārvaldniekam IceWM.\n"
+"Tas var parādīt HTML dokumentu no datnes vai pārlūkot tīmekļa vietni.\n"
+"Tas atceras apmeklētās lapas vēsturē, kurā var pārvietoties\n"
+"ar taustiņu piesaistēm un konteksta izvēlni (peles labais klikšķis).\n"
+"Tas neatbalsta ne attēlu renderēšanu, ne JavaScript.\n"
+"Ja datne vai URL nav norādīts, tiek parādīta IceWM rokasgrāmata\n"
+"no %s.\n"
+"\n"
+"Opcijas:\n"
+"  -d, --display=NOSAUKUMS  Lietojamā X servera NOSAUKUMS.\n"
+"  --sync              Sinhronizēt X11 komandas.\n"
+"\n"
+"  -B                  Parādīt IceWM rokasgrāmatas lapu icewmbg.\n"
+"  -b, --bugs          Parādīt IceWM kļūdu ziņojumus (vienkāršoti).\n"
+"  -f, --faq           Parādīt IceWM BUJ un pamācību.\n"
+"  -g                  Parādīt IceWM Github vietni.\n"
+"  -i, --icewm         Parādīt IceWM rokasgrāmatas lapu icewm.\n"
+"  -m, --manual        Parādīt IceWM rokasgrāmatu (noklusējums).\n"
+"  -s                  Parādīt IceWM rokasgrāmatas lapu icesound.\n"
+"  -t, --theme         Parādīt IceWM motīvu pamācību.\n"
+"  -w, --website       Parādīt IceWM tīmekļa vietni.\n"
+"\n"
+"  -V, --version       Parādīt versijas informāciju un iziet.\n"
+"  -h, --help          Parādīt šo lietošanas informāciju un iziet.\n"
+"\n"
+"Vides mainīgie:\n"
+"  DISPLAY=NOSAUKUMS   Lietojamā X servera nosaukums.\n"
+"\n"
+"Lai ziņotu par kļūdām, lūgtu atbalstu vai komentētu, apmeklējiet:\n"
+"%s\n"
+"\n"
 
 #: src/icehelp.cc:2592
-#, fuzzy, c-format
+#, c-format
 msgid "Ignoring option '%s'"
-msgstr "Nezināma darbība: `%s'"
+msgstr "Ignorē opciju „%s”"
 
 #: src/icelist.cc:60
 msgid "List View"
@@ -1380,130 +1429,127 @@ msgstr "Tā pati spēle"
 
 #: src/icesh.cc:85
 msgid "For help please consult the man page icesh(1).\n"
-msgstr ""
+msgstr "Palīdzību skatiet rokasgrāmatas lapā icesh(1).\n"
 
 #: src/icesh.cc:2000
 #, c-format
 msgid "Named symbols of the domain `%s' (numeric range: %ld-%ld):\n"
-msgstr "Nosauktie simboli domēnam `%s' (numuru apgabals: %ld-%ld):\n"
+msgstr "Domēna „%s” nosauktie simboli (skaitļu diapazons: %ld–%ld):\n"
 
 #: src/icesh.cc:2071
-#, fuzzy, c-format
+#, c-format
 msgid "Workspace out of range: %ld"
-msgstr "Darba vide ārpus ranga: %d"
+msgstr "Darba vieta ir ārpus diapazona: %ld"
 
 #: src/icesh.cc:2092
 #, c-format
 msgid "Invalid workspace name: `%s'"
-msgstr "Kļūdains darba vides nosaukums: `%s'"
+msgstr "Nederīgs darba vietas nosaukums: „%s”"
 
 #: src/icesh.cc:2813
 msgid "GNOME window layer"
-msgstr "GNOMEs loga slānis"
+msgstr "GNOME loga slānis"
 
 #: src/icesh.cc:2814
 msgid "IceWM tray option"
-msgstr "IceWM paplātes opcija"
+msgstr "IceWM ikonu joslas opcija"
 
 #: src/icesh.cc:2815
 msgid "Gravity symbols"
-msgstr ""
+msgstr "Piesaistes virziena simboli"
 
 #: src/icesh.cc:2816
-#, fuzzy
 msgid "Motif functions"
-msgstr "Iemīļotākās lietojumprogrammas"
+msgstr "Motif funkcijas"
 
 #: src/icesh.cc:2817
-#, fuzzy
 msgid "Motif decorations"
-msgstr "Iemīļotākās lietojumprogrammas"
+msgstr "Motif dekorācijas"
 
 #: src/icesh.cc:2818
-#, fuzzy
 msgid "EWMH window state"
-msgstr "GNOMEs loga stāvoklis"
+msgstr "EWMH loga stāvoklis"
 
 #: src/icesh.cc:2909 src/icesh.cc:2982
 #, c-format
 msgid "workspace #%d: `%s'\n"
-msgstr "darba vide #%d: `%s'\n"
+msgstr "darba vieta #%d: „%s”\n"
 
 #: src/icesh.cc:3254 src/icesh.cc:5168 src/icesh.cc:5771
-#, fuzzy, c-format
+#, c-format
 msgid "Invalid state: `%s'."
-msgstr "Kļūdains arguments: `%s'."
+msgstr "Nederīgs stāvoklis: „%s”."
 
 #: src/icesh.cc:3285 src/icesh.cc:4732 src/icesh.cc:4782 src/icesh.cc:6098
-#, fuzzy, c-format
+#, c-format
 msgid "Invalid argument: `%s'"
-msgstr "Kļūdains arguments: `%s'."
+msgstr "Nederīgs arguments: „%s”"
 
 #: src/icesh.cc:4323
 #, c-format
 msgid "Cannot get geometry of window 0x%lx"
-msgstr ""
+msgstr "Neizdevās iegūt loga 0x%lx ģeometriju"
 
 #: src/icesh.cc:4348
-#, fuzzy, c-format
+#, c-format
 msgid "Invalid Xinerama: `%s'."
-msgstr "Kļūdains arguments: `%s'."
+msgstr "Nederīgs Xinerama: „%s”."
 
 #: src/icesh.cc:4505 src/icesh.cc:4516 src/wmconfig.cc:139 src/wmsave.cc:65
 #: src/wmsave.cc:298 src/wmsave.cc:301
 #, c-format
 msgid "Unable to write to %s"
-msgstr ""
+msgstr "Neizdevās rakstīt %s"
 
 #: src/icesh.cc:4748
 #, c-format
 msgid "Action `%s' requires at least %d arguments."
-msgstr "Darbībai `%s' vajag vismaz %d argumentus."
+msgstr "Darbībai „%s” ir nepieciešami vismaz %d argumenti."
 
 #: src/icesh.cc:4757
 #, c-format
 msgid "Invalid expression: `%s'"
-msgstr "Kļūdaina izteiksme: `%s'"
+msgstr "Nederīga izteiksme: „%s”"
 
 #: src/icesh.cc:4768 src/icesound.cc:800 src/icewmbg.cc:1090
 #: src/icewmhint.cc:37 src/wmapp.cc:1374 src/yxapp.cc:1051
 #, c-format
 msgid "Can't open display: %s. X must be running and $DISPLAY set."
 msgstr ""
-"Nevaru atvērt displeju: %s. X ir jābūt palaistam un $DISPLEY uzstādītam."
+"Neizdevās atvērt displeju: %s. X jādarbojas, un jābūt iestatītam $DISPLAY."
 
 #: src/icesh.cc:4884
-#, fuzzy, c-format
+#, c-format
 msgid "Unexpected: `%s'."
-msgstr "Negaidīts atslēgvārds: %s"
+msgstr "Negaidīts: „%s”."
 
 #: src/icesh.cc:4916
 msgid "No windows found."
-msgstr ""
+msgstr "Nav atrasts neviens logs."
 
 #: src/icesh.cc:4932
 msgid "No actions specified."
-msgstr "Nav norādītu darbību."
+msgstr "Nav norādīta neviena darbība."
 
 #: src/icesh.cc:5092
 #, c-format
 msgid "Invalid window identifier: `%s'"
-msgstr "Kļūdains loga identifikators: `%s'"
+msgstr "Nederīgs loga identifikators: „%s”"
 
 #: src/icesh.cc:5108
-#, fuzzy, c-format
+#, c-format
 msgid "Invalid PID: `%s'"
-msgstr "Kļūdains arguments: `%s'."
+msgstr "Nederīgs PID: „%s”"
 
 #: src/icesh.cc:5141
-#, fuzzy, c-format
+#, c-format
 msgid "Invalid layer: `%s'."
-msgstr "Kļūdains arguments: `%s'."
+msgstr "Nederīgs slānis: „%s”."
 
 #: src/icesh.cc:6237
 #, c-format
 msgid "Unknown action: `%s'"
-msgstr "Nezināma darbība: `%s'"
+msgstr "Nezināma darbība: „%s”"
 
 #: src/iceskt.cc:41
 #, c-format
@@ -1526,6 +1572,19 @@ msgid ""
 "  -n, --notray        Do not start icewmtray.\n"
 "  -s, --sound         Also start icesound.\n"
 msgstr ""
+"  -c, --config=DATNE  IceWM ielādēs iestatījumus no DATNES.\n"
+"  -t, --theme=DATNE   IceWM ielādēs motīvu no DATNES.\n"
+"\n"
+"  -d, --display=NOSAUKUMS  Savienoties ar X serveri NOSAUKUMS.\n"
+"  -a, --alpha         Lietot 32 bitu vizuāli caurspīdīgumam.\n"
+"  --sync              Sinhronizēt saziņu ar X11 serveri.\n"
+"\n"
+"  -i, --icewm=DATNE   Lietot DATNI kā IceWM logu pārvaldnieku.\n"
+"  -o, --output=DATNE  Novirzīt visu izvadi uz DATNI.\n"
+"\n"
+"  -b, --nobg          Nestartēt icewmbg.\n"
+"  -n, --notray        Nestartēt icewmtray.\n"
+"  -s, --sound         Startēt arī icesound.\n"
 
 #: src/icesm.cc:85
 msgid ""
@@ -1536,16 +1595,23 @@ msgid ""
 "  -g, --catchsegv     Let \"/usr/bin/catchsegv\" run icewm.\n"
 "                      Gives a backtrace if icewm segfaults.\n"
 msgstr ""
+"\n"
+"Atkļūdošanas opcijas:\n"
+"  -v, --valgrind      Palaist icewm ar „/usr/bin/valgrind”.\n"
+"                      Rūpīgi pārbauda icewm izpildi.\n"
+"  -g, --catchsegv     Palaist icewm ar „/usr/bin/catchsegv”.\n"
+"                      Parāda izsekojumu, ja icewm rodas segmentācijas "
+"kļūda.\n"
 
 #: src/icesm.cc:193
-#, fuzzy, c-format
+#, c-format
 msgid "Unknown option '%s'"
-msgstr "Nezināma darbība: `%s'"
+msgstr "Nezināma opcija „%s”"
 
 #: src/icesm.cc:472 src/icesm.cc:632
-#, fuzzy, c-format
+#, c-format
 msgid "restart %s."
-msgstr "Pārstartēt"
+msgstr "pārstartēt %s."
 
 #: src/icesm.cc:523
 msgid ""
@@ -1556,82 +1622,86 @@ msgid ""
 "\t2: Abort this session?\n"
 "\t3: Run a terminal?\n"
 msgstr ""
+" IceWM 10 sekunžu laikā avarēja otro reizi. \n"
+" Vai vēlaties:\n"
+"\n"
+"\t1: pārstartēt IceWM?\n"
+"\t2: pārtraukt šo sesiju?\n"
+"\t3: palaist termināli?\n"
 
 #: src/icesm.cc:529
-#, fuzzy
 msgid "IceWM crash response"
-msgstr "IceWM paplātes opcija"
+msgstr "Rīcība pēc IceWM avārijas"
 
 #: src/icesound.cc:211 src/icesound.cc:319 src/icesound.cc:479
 #, c-format
 msgid "Playing sample #%d (%s)"
-msgstr "Atskaņoju #%d (%s)"
+msgstr "Atskaņo skaņu #%d (%s)"
 
 #: src/icesound.cc:329
 #, c-format
 msgid "%s: Invalid number of channels"
-msgstr ""
+msgstr "%s: nederīgs kanālu skaits"
 
 #: src/icesound.cc:335 src/icesound.cc:340
 msgid "Could not set OSS channels"
-msgstr ""
+msgstr "Neizdevās iestatīt OSS kanālus"
 
 #: src/icesound.cc:345 src/icesound.cc:373
 msgid "Could not sync OSS"
-msgstr ""
+msgstr "Neizdevās sinhronizēt OSS"
 
 #: src/icesound.cc:357
 msgid "OSS write failed"
-msgstr ""
+msgstr "OSS rakstīšana neizdevās"
 
 #: src/icesound.cc:361
 #, c-format
 msgid "OSS incomplete write (%d/%d)"
-msgstr ""
+msgstr "Nepilnīga OSS rakstīšana (%d/%d)"
 
 #: src/icesound.cc:368
-#, fuzzy
 msgid "Could not post OSS"
-msgstr "Nevaru ielādēt fontu kopu \"%s\"."
+msgstr "Neizdevās izpildīt OSS post"
 
 #: src/icesound.cc:397
-#, fuzzy, c-format
+#, c-format
 msgid "Could not open OSS device %s"
-msgstr "Nevaru atrast pikseļu karti %s"
+msgstr "Neizdevās atvērt OSS ierīci %s"
 
 #: src/icesound.cc:402
 msgid "Could not set OSS stereo"
-msgstr ""
+msgstr "Neizdevās iestatīt OSS stereo"
 
 #: src/icesound.cc:407
 msgid "Could not reset OSS DSP"
-msgstr ""
+msgstr "Neizdevās atiestatīt OSS DSP"
 
 #: src/icesound.cc:412
 msgid "Could not set OSS format"
-msgstr ""
+msgstr "Neizdevās iestatīt OSS formātu"
 
 #: src/icesound.cc:499
 #, c-format
 msgid "ao_open_live failed with %d"
-msgstr ""
+msgstr "ao_open_live neizdevās ar kodu %d"
 
 #: src/icesound.cc:510
 msgid "ao_play failed"
-msgstr ""
+msgstr "ao_play neizdevās"
 
 #: src/icesound.cc:680
 #, c-format
 msgid "Unrecognized option: %s\n"
-msgstr "Nezināma opcija: %s\n"
+msgstr "Neatpazīta opcija: %s\n"
 
 #: src/icesound.cc:683 src/icesound.cc:978
 #, c-format
 msgid "Unrecognized argument: %s\n"
-msgstr "Nezināms arguments: %s\n"
+msgstr "Neatpazīts arguments: %s\n"
 
 #: src/icesound.cc:694
-#, fuzzy, c-format
+#, c-format
 msgid ""
 "Usage: %s [OPTION]...\n"
 "\n"
@@ -1683,90 +1753,105 @@ msgid ""
 msgstr ""
 "Lietošana: %s [OPCIJA]...\n"
 "\n"
-"Atskaņo audio failus pie IceWM ierosinātām GLI darbībām.\n"
+"Atskaņo audio datnes, kad IceWM izraisa saskarnes notikumus.\n"
+"Pašlaik konfigurētās skaņas saskarnes: %s.\n"
+"Icesound izvēlēsies no tām pirmo, kas ir lietojama.\n"
 "\n"
 "Opcijas:\n"
 "\n"
-"-d, --display=DISPLEJS        IceWM izmantotais displejs (noklusētais: "
-"$DISPLAY).\n"
-"-s, --sample-dir=DIR          Specifies the directory which contains\n"
-"                              the sound files (ie ~/.icewm/sounds).\n"
-"-i, --interface=TARGET        Specifies the sound output target\n"
-"                              interface, one of ALSA, OSS, YIFF, ESD\n"
-"-D, --device=DEVICE           (ALSA OSS) specifies the digital signal\n"
-"                              processor (default (ALSA) default (OSS) /dev/"
-"dsp).\n"
-"-S, --server=ADDR:PORT        (ESD and YIFF) specifies server address and\n"
-"                              port number (default localhost:16001 for ESD\n"
-"                              and localhost:9433 for YIFF).\n"
-"-m, --audio-mode[=MODE]       (YIFF only) specifies the Audio mode (leave\n"
-"                              blank to get a list).\n"
-"--audio-mode-auto             (YIFF only) change Audio mode on the fly to\n"
-"                              best match sample's Audio (can cause\n"
-"                              problems with other Y clients, overrides\n"
-"                              --audio-mode).\n"
+" -d, --display=DISPLEJS  IceWM lietotais X11 displejs (noklusējums: $DISPLAY)"
+".\n"
 "\n"
-"-v, --verbose                 Be verbose (prints out each sound event to\n"
-"                              stdout).\n"
-"-V, --version                 Izvada informāciju par versiju un iziet.\n"
-"-h, --help                    Izvada [šo] palīdzības ekrānu un iziet.\n"
+" -s, --sample-dir=DIR    Norāda direktoriju ar skaņas datnēm.\n"
+"                         Noklusējums ir $HOME/.config/icewm/sounds.\n"
+"\n"
+" -i, --interface=SARAKSTS  Norāda audio izvades saskarnes. Viena vai "
+"vairākas no:\n"
+"                         %s, atdalītas ar komatiem.\n"
+"\n"
+" -D, --device=IERĪCE     Tikai saderībai ar vecākām versijām: noklusējuma "
+"ierīce. \n"
+"                         Ieteicams lietot kādu no opcijām -A/-O/-S.\n"
+"\n"
+" -O, --oss=IERĪCE        Norāda OSS ierīci (noklusējums: „%s”).\n"
+"\n"
+" -A, --alsa=IERĪCE       Norāda ALSA ierīci (noklusējums: „%s”).\n"
+"\n"
+" -z, --snooze=milisek    Norāda pauzi starp skaņas notikumiem\n"
+"                         milisekundēs. Noklusējums ir 500 milisekundes.\n"
+"\n"
+" -p, --play=skaņa        Atskaņo norādīto skaņu (nosaukums vai numurs) un "
+"iziet.\n"
+"\n"
+" -l, --list-files        Parāda pieejamo skaņas datņu ceļus un iziet.\n"
+"\n"
+"     --list-sounds       Parāda atbalstīto skaņas datņu nosaukumus un "
+"iziet.\n"
+"\n"
+"     --list-interfaces   Parāda atbalstītās audio saskarnes un iziet.\n"
+"\n"
+" -v, --verbose           Detalizēta izvade: parādīt katru skaņas notikumu.\n"
+"\n"
+" -V, --version           Parāda versijas informāciju un iziet.\n"
+"\n"
+" -h, --help              Parāda šo palīdzību un iziet.\n"
 "\n"
 "Atgrieztās vērtības:\n"
 "\n"
-"0     Veiksme.\n"
-"1     Vispārīga kļūda.\n"
-"2     Komandrindas kļūda.\n"
-"3     Apakšsistēmas kļūda (piemēram, nevar pieslēgties serverim).\n"
+"  0    Izdevās.\n"
+"  1    Vispārīga kļūda.\n"
+"  2    Komandrindas kļūda.\n"
+"  3    Apakšsistēmas kļūda (piem., nevar savienoties ar serveri).\n"
 "\n"
 
 #: src/icesound.cc:785
 #, c-format
 msgid "No audio for %s"
-msgstr ""
+msgstr "Notikumam %s nav skaņas"
 
 #: src/icesound.cc:862
 msgid "Could not get GUI event property"
-msgstr ""
+msgstr "Neizdevās iegūt saskarnes notikuma īpašību"
 
 #: src/icesound.cc:866
 #, c-format
 msgid "Received invalid GUI event %d"
-msgstr ""
+msgstr "Saņemts nederīgs saskarnes notikums %d"
 
 #: src/icesound.cc:870
 #, c-format
 msgid "Received GUI event %s"
-msgstr ""
+msgstr "Saņemts saskarnes notikums %s"
 
 #: src/icesound.cc:884
 #, c-format
 msgid "Too quick; ignoring %s."
-msgstr ""
+msgstr "Pārāk ātri; ignorē %s."
 
 #: src/icesound.cc:888
 #, c-format
 msgid "Support for the %s interface not compiled."
-msgstr "%s interfeisa atbalsts nav iekompilēts."
+msgstr "Saskarnes %s atbalsts nav iekompilēts."
 
 #: src/icesound.cc:921
 #, c-format
 msgid "Unsupported interface: %s."
-msgstr "Neatbalstīts interfeiss: %s."
+msgstr "Neatbalstīta saskarne: %s."
 
 #: src/icesound.cc:930
 #, c-format
 msgid "Using %s audio."
-msgstr ""
+msgstr "Lieto %s audio."
 
 #: src/icesound.cc:934
-#, fuzzy, c-format
+#, c-format
 msgid "Failed to connect to audio interfaces %s."
-msgstr "Nevarēju atvērt %s: %s"
+msgstr "Neizdevās savienoties ar audio saskarnēm %s."
 
 #: src/icesound.cc:946
-#, fuzzy, c-format
+#, c-format
 msgid "Received signal %s: Terminating..."
-msgstr "Saņēmts signāls %d: beidzu..."
+msgstr "Saņemts signāls %s: beidz darbu…"
 
 #: src/icetray.cc:220
 msgid ""
@@ -1777,6 +1862,12 @@ msgid ""
 "  -c, --config=FILE   Load preferences from FILE.\n"
 "  -t, --theme=FILE    Load the theme from FILE.\n"
 msgstr ""
+"  -n, --notify        Informēt vecākprocesu, nosūtot signālu USR1.\n"
+"  --display=NOSAUKUMS  Savienoties ar X serveri NOSAUKUMS.\n"
+"  --sync              Sinhronizēt saziņu ar X11 serveri.\n"
+"\n"
+"  -c, --config=DATNE  Ielādēt iestatījumus no DATNES.\n"
+"  -t, --theme=DATNE   Ielādēt motīvu no DATNES.\n"
 
 #: src/iceview.cc:59
 msgid "Hex View"
@@ -1788,19 +1879,18 @@ msgstr "Ctrl+H"
 
 #: src/iceview.cc:60
 msgid "Expand Tabs"
-msgstr "Izvērst tabus"
+msgstr "Izvērst tabulatorus"
 
 #: src/iceview.cc:61
 msgid "Wrap Lines"
-msgstr "Pārnest rindas"
+msgstr "Aplauzt rindas"
 
 #: src/icewmbg.cc:35 src/icewmbg.cc:374
-#, fuzzy, c-format
+#, c-format
 msgid "Failed to load image '%s'."
-msgstr "Nevarēju atvērt %s: %s"
+msgstr "Neizdevās ielādēt attēlu „%s”."
 
 #: src/icewmbg.cc:970
-#, fuzzy
 msgid ""
 "Usage: icewmbg [OPTIONS]\n"
 "Where multiple values can be given they are separated by commas.\n"
@@ -1850,30 +1940,66 @@ msgid ""
 " center:0 scaled:1 = fill both dimensions and keep aspect ratio\n"
 "\n"
 msgstr ""
-"Lietošana: icewmbg [ -r | -q ]\n"
-" -r  Pārstartēt icewmbg\n"
-" -q  Iziet no icewmbg\n"
-"Ielādē uzstādījumu failā norādīto darbavirsmas fonu\n"
-" DesktopBackgroundCenter  - Display desktop background centered, not tiled\n"
-" SupportSemitransparency  - puscaurspīdīgo termināļu atbalsts\n"
-" DesktopBackgroundColor   - Darbavirsmas fona krāsa\n"
-" DesktopBackgroundImage   - Darbavirsmas fona bilde\n"
-" DesktopTransparencyColor - Logu caurspīdīguma krāsa\n"
-" DesktopTransparencyImage - Logu caurspīdīguma attēls\n"
+"Lietošana: icewmbg [OPCIJAS]\n"
+"Ja var norādīt vairākas vērtības, tās atdala ar komatiem.\n"
+"Ja attēls ir direktorija, tiek lietoti visi tajā esošie attēli.\n"
+"\n"
+"Opcijas:\n"
+"  -p, --replace        Aizstāt jau palaisto icewmbg.\n"
+"  -q, --quit           Likt palaistajam icewmbg beigt darbu.\n"
+"  -r, --restart        Likt palaistajam icewmbg pārstartēties.\n"
+"  -u, --shuffle        Sajaukt fona attēlu sarakstu (no jauna).\n"
+"\n"
+"  -c, --config=DATNE   Ielādēt iestatījumus no DATNES.\n"
+"  -t, --theme=NOSAUKUMS  Ielādēt motīvu NOSAUKUMS.\n"
+"\n"
+"  -i, --image=DATNE(S)  Ielādēt fona attēlus no DATNES(-ĒM).\n"
+"  -k, --color=KRĀSA(S)  Lietot fona krāsas KRĀSA(S).\n"
+"\n"
+"  -s, --semis=DATNE(S)  Ielādēt caurspīdīguma attēlus no DATNES(-ĒM).\n"
+"  -x, --trans=KRĀSA(S)  Lietot caurspīdīguma krāsas KRĀSA(S).\n"
+"\n"
+"  -e, --center=0/1     Atspējot/iespējot fona centrēšanu.\n"
+"  -a, --scaled=0/1     Atspējot/iespējot fona mērogošanu.\n"
+"  -m, --multi=0/1      Atspējot/iespējot vairāku monitoru fonu.\n"
+"  -y, --cycle=SEKUNDES  Mainīt fonu ik pēc SEKUNDĒM.\n"
+"\n"
+"  --display=NOSAUKUMS  Savienoties ar X serveri NOSAUKUMS.\n"
+"  --sync               Sinhronizēt saziņu ar X11 serveri.\n"
+"\n"
+"  -h, --help           Parādīt šo lietošanas informāciju un iziet.\n"
+"  -V, --version        Parādīt versijas informāciju un iziet.\n"
+"\n"
+"Ielādē darbvirsmas fonu atbilstoši iestatījumu datnei:\n"
+" DesktopBackgroundCenter  - rādīt darbvirsmas fonu centrētu\n"
+" DesktopBackgroundScaled  - rādīt darbvirsmas fonu mērogotu\n"
+" DesktopBackgroundColor   - darbvirsmas fona krāsa(s)\n"
+" DesktopBackgroundImage   - darbvirsmas fona attēls(-i)\n"
+" ShuffleBackgroundImages  - sajaukt fona attēlu sarakstu\n"
+" SupportSemitransparency  - daļēji caurspīdīgu termināļu atbalsts\n"
+" DesktopTransparencyColor - daļējas caurspīdības fona krāsa(s)\n"
+" DesktopTransparencyImage - daļējas caurspīdības fona attēls(-i)\n"
+" DesktopBackgroundMultihead - viens fons visiem monitoriem\n"
+" CycleBackgroundsPeriod   - sekundes starp fonu maiņu\n"
+"\n"
+" center:0 scaled:0 = izklāts\n"
+" center:1 scaled:0 = centrēts\n"
+" center:1 scaled:1 = aizpilda vienu dimensiju, saglabājot malu attiecību\n"
+" center:0 scaled:1 = aizpilda abas dimensijas, saglabājot malu attiecību\n"
+"\n"
 
 #: src/icewmbg.cc:1251 src/wmapp.cc:1981
-#, fuzzy, c-format
+#, c-format
 msgid "Unrecognized option '%s'."
-msgstr "Nezināma opcija: %s\n"
+msgstr "Neatpazīta opcija „%s”."
 
 #: src/icewmbg.cc:1338
 msgid "Cannot start, because another icewmbg is still running."
-msgstr ""
+msgstr "Nevar startēt, jo jau darbojas cits icewmbg."
 
 #: src/icewmhint.cc:20
-#, fuzzy
 msgid "Usage: icewmhint class.instance option arg\n"
-msgstr "Lietošana: icewmhint [klase.instance] opcija arg\n"
+msgstr "Lietošana: icewmhint klase.instance opcija arg\n"
 
 #: src/icewmhint.cc:57
 #, c-format
@@ -1882,7 +2008,7 @@ msgstr "Nepietiek atmiņas (garums=%d)."
 
 #: src/misc.cc:70 src/misc.cc:82
 msgid "Warning: "
-msgstr "Uzmanību:"
+msgstr "Brīdinājums: "
 
 #: src/misc.cc:405
 #, c-format
@@ -1895,16 +2021,23 @@ msgid ""
 "  -h, --help          Prints this usage screen and exits.\n"
 "\n"
 msgstr ""
+"Lietošana: %s [OPCIJAS]\n"
+"Opcijas:\n"
+"%s\n"
+"  -C, --copying       Parāda licences informāciju un iziet.\n"
+"  -V, --version       Parāda versijas informāciju un iziet.\n"
+"  -h, --help          Parāda šo lietošanas informāciju un iziet.\n"
+"\n"
 
 #: src/movesize.cc:858
 #, c-format
 msgid "Unknown direction in move/resize request: %d"
-msgstr "Nezināms virziens kustināšanas/izmēra maiņas pieprasījumam: %d"
+msgstr "Nezināms virziens pārvietošanas/izmēra maiņas pieprasījumā: %d"
 
 #: src/upath.cc:172
-#, fuzzy, c-format
+#, c-format
 msgid "Unable to create directory %s"
-msgstr "Neizdevās izveidot bērnprocesu: %s"
+msgstr "Neizdevās izveidot direktoriju %s"
 
 #: src/wmabout.cc:29
 msgid "(C)"
@@ -1912,93 +2045,92 @@ msgstr "©"
 
 #: src/wmabout.cc:45
 msgid "Theme:"
-msgstr "Tēma:"
+msgstr "Motīvs:"
 
 #: src/wmabout.cc:46
 msgid "Theme Description:"
-msgstr "Tēmas apraksts:"
+msgstr "Motīva apraksts:"
 
 #: src/wmabout.cc:47
 msgid "Theme Author:"
-msgstr "Tēmas autors:"
+msgstr "Motīva autors:"
 
 #: src/wmabout.cc:56
 msgid "CodeSet:"
-msgstr ""
+msgstr "Kodu kopa:"
 
 #: src/wmabout.cc:57
 msgid "Language:"
-msgstr ""
+msgstr "Valoda:"
 
 #: src/wmabout.cc:61
 msgid "DoubleBuffer"
-msgstr ""
+msgstr "Dubultā buferēšana"
 
 #: src/wmabout.cc:62
 msgid "AlphaBlending"
-msgstr ""
+msgstr "Alfa sajaukšana"
 
 #: src/wmabout.cc:65
 msgid "Renderer:"
-msgstr ""
+msgstr "Renderētājs:"
 
 #: src/wmabout.cc:73
 msgid "icewm - About"
-msgstr "icewm - Par"
+msgstr "Par icewm"
 
 #: src/wmapp.cc:91
-#, fuzzy
 msgid "A window manager is already running, use --replace to replace it"
-msgstr "Cits logu pārvaldnieks jau ir palaists, beidzu..."
+msgstr "Logu pārvaldnieks jau darbojas; lai to aizstātu, lietojiet --replace"
 
 #: src/wmapp.cc:107
 #, c-format
 msgid "Failed to become the owner of the %s selection"
-msgstr ""
+msgstr "Neizdevās kļūt par atlases %s īpašnieku"
 
 #: src/wmapp.cc:111
 msgid "Waiting to replace the old window manager"
-msgstr ""
+msgstr "Gaida, lai aizstātu veco logu pārvaldnieku"
 
 #: src/wmapp.cc:116
 msgid "done."
-msgstr ""
+msgstr "gatavs."
 
 #: src/wmapp.cc:549
 msgid "_Logout"
-msgstr "Iz_logoties"
+msgstr "_Izrakstīties"
 
 #: src/wmapp.cc:550
 msgid "_Cancel logout"
-msgstr "At_celt izlogošanos"
+msgstr "At_celt izrakstīšanos"
 
 #: src/wmapp.cc:556
 msgid "Lock _Workstation"
-msgstr "_Noslēgt darbstaciju"
+msgstr "Slēgt _darbstaciju"
 
 #: src/wmapp.cc:558 src/wmdialog.cc:88
 msgid "Re_boot"
-msgstr "_Pārstartēt datoru"
+msgstr "_Pārstartēt"
 
 #: src/wmapp.cc:560 src/wmdialog.cc:89
 msgid "Shut_down"
-msgstr "Izslēgt _datoru"
+msgstr "I_zslēgt"
 
 #: src/wmapp.cc:562 src/wmdialog.cc:85
 msgid "_Sleep mode"
-msgstr ""
+msgstr "Ie_snaudināt"
 
 #: src/wmapp.cc:564 src/wmdialog.cc:90
 msgid "_Hibernate"
-msgstr ""
+msgstr "_Hibernēt"
 
 #: src/wmapp.cc:568
 msgid "Restart _Icewm"
-msgstr "Pārstartēt _Icewm"
+msgstr "Pārstartēt ic_ewm"
 
 #: src/wmapp.cc:570
 msgid "Restart _Xterm"
-msgstr "Pārstartēt _Xterm"
+msgstr "Pārstartēt _xterm"
 
 #: src/wmapp.cc:580
 msgid "_Menu"
@@ -2014,11 +2146,11 @@ msgstr "_Doks"
 
 #: src/wmapp.cc:583
 msgid "_OnTop"
-msgstr "_Virs"
+msgstr "_Virspusē"
 
 #: src/wmapp.cc:584
 msgid "_Normal"
-msgstr "_Normālais"
+msgstr "_Parasts"
 
 #: src/wmapp.cc:585
 msgid "_Below"
@@ -2026,71 +2158,71 @@ msgstr "_Zem"
 
 #: src/wmapp.cc:586
 msgid "D_esktop"
-msgstr "_Darbavirsma"
+msgstr "Darbvir_sma"
 
 #: src/wmapp.cc:630 src/wmwinlist.cc:369
 msgid "Move to New _Window"
-msgstr ""
+msgstr "Pārvietot uz jaunu _logu"
 
 #: src/wmapp.cc:640
 msgid "Left Half"
-msgstr ""
+msgstr "Kreisā puse"
 
 #: src/wmapp.cc:641
 msgid "Right Half"
-msgstr ""
+msgstr "Labā puse"
 
 #: src/wmapp.cc:642
 msgid "Top Half"
-msgstr ""
+msgstr "Augšējā puse"
 
 #: src/wmapp.cc:643
 msgid "Bottom Half"
-msgstr ""
+msgstr "Apakšējā puse"
 
 #: src/wmapp.cc:645
 msgid "Top Left"
-msgstr ""
+msgstr "Augšā pa kreisi"
 
 #: src/wmapp.cc:646
 msgid "Top Right"
-msgstr ""
+msgstr "Augšā pa labi"
 
 #: src/wmapp.cc:647
 msgid "Bottom Left"
-msgstr ""
+msgstr "Apakšā pa kreisi"
 
 #: src/wmapp.cc:648
 msgid "Bottom Right"
-msgstr ""
+msgstr "Apakšā pa labi"
 
 #: src/wmapp.cc:649
 msgid "Center"
-msgstr ""
+msgstr "Centrā"
 
 #. TRANSLATORS: This appears in a group with others items, so please make the hotkeys unique in the set: # T_ile Horizontally, Ca_scade, _Arrange, _Minimize All, _Hide All, _Undo, Arrange _Icons, _Windows, _Refresh, _About, _Logout
 #: src/wmapp.cc:651 src/wmtaskbar.cc:217 src/wmwinlist.cc:457
 #: src/wmwinlist.cc:490
 msgid "T_ile Horizontally"
-msgstr "Kārtot blakus hor_izontāli"
+msgstr "Izklāt _horizontāli"
 
 #. TRANSLATORS: This appears in a group with others items, so please make the hotkeys unique in the set: # T_ile Horizontally, Ca_scade, _Arrange, _Minimize All, _Hide All, _Undo, Arrange _Icons, _Windows, _Refresh, _About, _Logout
 #: src/wmapp.cc:653 src/wmtaskbar.cc:215 src/wmwinlist.cc:456
 #: src/wmwinlist.cc:489
 msgid "Tile _Vertically"
-msgstr "Kārtot blakus _vertikāli"
+msgstr "Izklāt _vertikāli"
 
 #: src/wmapp.cc:665 src/wmwinlist.cc:437
 msgid "_Restore"
-msgstr "At_jaunot"
+msgstr "A_tjaunot"
 
 #: src/wmapp.cc:667
 msgid "_Move"
-msgstr "Pā_rvietot"
+msgstr "_Pārvietot"
 
 #: src/wmapp.cc:669
 msgid "_Size"
-msgstr "Izmēr_s"
+msgstr "Mainīt i_zmēru"
 
 #: src/wmapp.cc:671 src/wmwinlist.cc:438
 msgid "Mi_nimize"
@@ -2098,71 +2230,67 @@ msgstr "Mi_nimizēt"
 
 #: src/wmapp.cc:673 src/wmwinlist.cc:439
 msgid "Ma_ximize"
-msgstr "Ma_ksimizēt"
+msgstr "_Maksimizēt"
 
 #: src/wmapp.cc:674 src/wmwinlist.cc:440
-#, fuzzy
 msgid "Maximize_Vert"
-msgstr "Maksimizēt"
+msgstr "Maksimizēt _vertikāli"
 
 #: src/wmapp.cc:675 src/wmwinlist.cc:441
-#, fuzzy
 msgid "MaximizeHori_z"
-msgstr "Maksimizēt"
+msgstr "Maksimizēt h_orizontāli"
 
 #: src/wmapp.cc:678 src/wmwinlist.cc:442
 msgid "_Fullscreen"
-msgstr "_Pilnekrānā"
+msgstr "Pilnek_rāns"
 
 #: src/wmapp.cc:681 src/wmwinlist.cc:444
 msgid "_Hide"
-msgstr "N_oslēpt"
+msgstr "_Slēpt"
 
 #: src/wmapp.cc:683 src/wmwinlist.cc:445
 msgid "Roll_up"
-msgstr "Sar_itināt"
+msgstr "_Uzrullēt"
 
 #: src/wmapp.cc:690
 msgid "R_aise"
-msgstr "P_aaugstināt"
+msgstr "Pa_celt"
 
 #: src/wmapp.cc:692 src/wmwinlist.cc:447
 msgid "_Lower"
-msgstr "Pa_zemināt"
+msgstr "No_laist"
 
 #: src/wmapp.cc:694 src/wmwinlist.cc:448
 msgid "La_yer"
-msgstr "S_lānis"
+msgstr "Slān_is"
 
 #: src/wmapp.cc:697 src/wmwinlist.cc:449
 msgid "Tile"
-msgstr ""
+msgstr "Izklāt"
 
 #: src/wmapp.cc:701 src/wmwinlist.cc:451
 msgid "Move _To"
-msgstr "Pārvie_tot uz"
+msgstr "Pārvi_etot uz"
 
 #: src/wmapp.cc:702 src/wmwinlist.cc:452
-#, fuzzy
-#| msgid "Occupy _All"
 msgid "_Occupy All"
-msgstr "_Aizņemt visas"
+msgstr "Visās _darba vietās"
 
 #: src/wmapp.cc:706 src/wmwinlist.cc:453
 msgid "Tray _icon"
-msgstr "Paplātes _ikona"
+msgstr "Ikonu _joslas ikona"
 
 #: src/wmapp.cc:708 src/wmwinlist.cc:454
 msgid "R_ename title"
-msgstr ""
+msgstr "Pārdēvēt virsra_kstu"
 
 #: src/wmapp.cc:713 src/wmwinlist.cc:469 src/wmwinlist.cc:477
 msgid "_Close"
-msgstr "Aiz_vērt"
+msgstr "_Aizvērt"
 
 #: src/wmapp.cc:715 src/wmwinlist.cc:471
 msgid "_Kill Client"
-msgstr "Nogalināt _klientu"
+msgstr "No_beigt klientu"
 
 #: src/wmapp.cc:718 src/wmdialog.cc:91 src/wmwinmenu.cc:141
 msgid "_Window list"
@@ -2170,7 +2298,7 @@ msgstr "_Logu saraksts"
 
 #: src/wmapp.cc:760
 msgid "Another window manager already running, exiting..."
-msgstr "Cits logu pārvaldnieks jau ir palaists, beidzu..."
+msgstr "Jau darbojas cits logu pārvaldnieks, beidz darbu…"
 
 #: src/wmapp.cc:835
 #, c-format
@@ -2178,27 +2306,30 @@ msgid ""
 "Could not restart: %s\n"
 "Does $PATH lead to %s?"
 msgstr ""
-"Nevaru pārstartēt: %s\n"
+"Neizdevās pārstartēt: %s\n"
 "Vai $PATH ved pie %s?"
 
 #: src/wmapp.cc:1033
 msgid "Confirm Restart as Terminal"
-msgstr ""
+msgstr "Apstipriniet pārstartēšanu kā termināli"
 
 #: src/wmapp.cc:1034
 msgid ""
 "Unmanage all applications and restart\n"
 "as a terminal. Proceed?"
 msgstr ""
+"Pārtraukt visu lietotņu pārvaldību un pārstartēt\n"
+"kā termināli. Vai turpināt?"
 
 #: src/wmapp.cc:1375 src/yxapp.cc:1052
 msgid "<none>"
-msgstr "<nekas>"
+msgstr "<nav>"
 
 #: src/wmapp.cc:1704
 msgid ""
 "  --client-id=ID      Client id to use when contacting session manager.\n"
 msgstr ""
+"  --client-id=ID      Klienta ID, ko lietot saziņai ar sesiju pārvaldnieku.\n"
 
 #: src/wmapp.cc:1710
 msgid ""
@@ -2206,6 +2337,9 @@ msgid ""
 "  --debug             Print generic debug messages.\n"
 "  --debug-z           Print debug messages regarding window stacking.\n"
 msgstr ""
+"\n"
+"  --debug             Parādīt vispārīgus atkļūdošanas ziņojumus.\n"
+"  --debug-z           Parādīt atkļūdošanas ziņojumus par logu grēdu.\n"
 
 #: src/wmapp.cc:1718
 msgid ""
@@ -2218,17 +2352,26 @@ msgid ""
 "  --rewrite-preferences  Update an existing preferences file.\n"
 "  --trace=conf,icon   Trace paths used to load configuration.\n"
 msgstr ""
+"\n"
+"  -a, --alpha         Lietot 32 bitu vizuāli caurspīdīgumam.\n"
+"  -c, --config=DATNE  Ielādēt iestatījumus no DATNES.\n"
+"  -t, --theme=DATNE   Ielādēt motīvu no DATNES.\n"
+"  -s, --splash=ATTĒLS  Startējot īsu brīdi rādīt ATTĒLU.\n"
+"  -p, --postpreferences  Parādīt iestatījumus pēc visas apstrādes.\n"
+"  --rewrite-preferences  Atjaunināt esošu iestatījumu datni.\n"
+"  --trace=conf,icon   Izsekot ceļus, no kuriem ielādē konfigurāciju.\n"
 
 #: src/wmapp.cc:1729
 msgid "  -o, --output=FILE   Redirect all output to FILE.\n"
-msgstr ""
+msgstr "  -o, --output=DATNE  Novirzīt visu izvadi uz DATNI.\n"
 
 #: src/wmapp.cc:1735
 msgid "  -i, --install=THEME Install THEME from extra or 'list'.\n"
 msgstr ""
+"  -i, --install=MOTĪVS  Instalēt MOTĪVU no papildu motīviem vai „list”.\n"
 
 #: src/wmapp.cc:1738
-#, fuzzy, c-format
+#, c-format
 msgid ""
 "Usage: %s [OPTIONS]\n"
 "Starts the IceWM window manager.\n"
@@ -2259,61 +2402,63 @@ msgid ""
 "\n"
 msgstr ""
 "Lietošana: %s [OPCIJAS]\n"
-"Palaiž IceWM logu pārvaldnieku.\n"
+"Startē logu pārvaldnieku IceWM.\n"
 "\n"
 "Opcijas:\n"
-"  --display=NOSAUKUMS Lietojamā X servera NOSAUKUMS.\n"
+"  -d, --display=NOSAUKUMS  Lietojamā X servera NOSAUKUMS.\n"
 "%s  --sync              Sinhronizēt X11 komandas.\n"
+"%s\n"
+"  -V, --version       Parāda versijas informāciju un iziet.\n"
+"  -h, --help          Parāda šo lietošanas informāciju un iziet.\n"
+"%s\n"
+"  --replace           Aizstāt esošu logu pārvaldnieku.\n"
+"  -r, --restart       Likt palaistajam icewm pārstartēties.\n"
 "\n"
-"  -c, --config=FAILS  Ielādēt uzstādījumus no FAILA.\n"
-"  -t, --theme=FAILS   Ielādēt tēmu no FAILA.\n"
-"  -n, --no-configure  Ignorēt uzstādījumu failu.\n"
-"\n"
-"  -v, --version       Izvada informāciju par versiju un iziet.\n"
-"  -h, --help          Izvada šo palīdzības ekrānu un iziet.\n"
-"%s  --restart           Nelietojiet šo: tas ir iekšējais karodziņš\n"
+"  --configured        Parādīt kompilēšanas laika konfigurāciju.\n"
+"  --directories       Parādīt konfigurācijas direktorijas.\n"
+"  -l, --list-themes   Parādīt visu pieejamo motīvu sarakstu.\n"
 "%s\n"
 "Vides mainīgie:\n"
-"  ICEWM_PRIVCFG=CEĻŠ  Privāto konfigurācijas failu katalogs,\n"
-"                      noklusētais ir \"$HOME/.icewm/\".\n"
-"  DISPLAY=NOSAUKUMS   Lietojamā X servera nosaukums, noklusētais atkarīgs no "
-"XLib.\n"
-"  MAIL=URL            Pasta kastītes atrašānās vieta. Ja shēma nav "
-"norādīta,\n"
-"                      tiek pieņemta lokālā \"file\" shēma.\n"
+"  ICEWM_PRIVCFG=CEĻŠ  Lietotāja konfigurācijas datņu direktorija;\n"
+"                      pēc noklusējuma „$XDG_CONFIG_HOME/icewm”, ja tā "
+"eksistē,\n"
+"                      citādi „$HOME/.icewm”.\n"
+"  DISPLAY=NOSAUKUMS   Lietojamā X servera nosaukums.\n"
+"  MAIL=URL            Jūsu pastkastes atrašanās vieta.\n"
 "\n"
-"Apmeklējiet https://ice-wm.org/, lai ziņotu par kļūdām, prasītu atbalstu vai "
-"atstātu komentārus...\n"
+"Lai ziņotu par kļūdām, lūgtu atbalstu vai komentētu, apmeklējiet:\n"
+"%s\n"
+"\n"
 
 #: src/wmapp.cc:1804
 #, c-format
 msgid "%s configuration directories:\n"
-msgstr ""
+msgstr "%s konfigurācijas direktorijas:\n"
 
 #: src/wmapp.cc:1892
-#, fuzzy, c-format
+#, c-format
 msgid "%s configured options:%s\n"
-msgstr "Nezināma opcija: %s\n"
+msgstr "%s konfigurētās opcijas:%s\n"
 
 #: src/wmapp.cc:2031
 msgid "Confirm Logout"
-msgstr "Apstiprināt izlogošanos"
+msgstr "Apstipriniet izrakstīšanos"
 
 #: src/wmapp.cc:2032
 msgid ""
 "Logout will close all active applications.\n"
 "Proceed?"
 msgstr ""
-"Izlogošanās aizvērs visas aktivās lietojumprogrammas.\n"
-"Turpināt?"
+"Izrakstoties tiks aizvērtas visas aktīvās lietotnes.\n"
+"Vai turpināt?"
 
 #: src/wmbutton.cc:124
 msgid "Raise/Lower"
-msgstr "Paaugstināt/pazemināt"
+msgstr "Pacelt/nolaist"
 
 #: src/wmbutton.cc:127
 msgid "Hide"
-msgstr "Noslēpt"
+msgstr "Slēpt"
 
 #: src/wmbutton.cc:131
 msgid "Restore"
@@ -2329,11 +2474,11 @@ msgstr "Minimizēt"
 
 #: src/wmbutton.cc:141
 msgid "Rolldown"
-msgstr "Atritināt"
+msgstr "Norullēt"
 
 #: src/wmbutton.cc:143
 msgid "Rollup"
-msgstr "Saritināt"
+msgstr "Uzrullēt"
 
 #: src/wmclient.cc:479
 #, c-format
@@ -2341,26 +2486,27 @@ msgid ""
 "Client %s with PID %ld fails to respond.\n"
 "Do you wish to terminate this client?\n"
 msgstr ""
+"Klients %s ar PID %ld nereaģē.\n"
+"Vai vēlaties nobeigt šo klientu?\n"
 
 #: src/wmconfig.cc:35 src/wmconfig.cc:40 src/wmconfig.cc:46
-#, fuzzy, c-format
+#, c-format
 msgid "Failed to load theme %s"
-msgstr "Nevarēju atvērt %s: %s"
+msgstr "Neizdevās ielādēt motīvu %s"
 
 #: src/wmconfig.cc:113
-#, fuzzy, c-format
+#, c-format
 msgid "Unknown value '%s' for option '%s'."
-msgstr "Nezināma darbība: `%s'"
+msgstr "Nezināma vērtība „%s” opcijai „%s”."
 
 #: src/wmconfig.cc:175 src/wmsave.cc:306
-#, fuzzy, c-format
+#, c-format
 msgid "Unable to rename %s to %s"
-msgstr "Nevarēju atvērt %s: %s"
+msgstr "Neizdevās pārdēvēt %s par %s"
 
 #: src/wmdialog.cc:84
-#, fuzzy
 msgid "Loc_k Workstation"
-msgstr "_Noslēgt darbstaciju"
+msgstr "Slēgt _darbstaciju"
 
 #: src/wmdialog.cc:86 src/ymsgbox.cc:51
 msgid "_Cancel"
@@ -2370,23 +2516,23 @@ msgstr "At_celt"
 #: src/wmdialog.cc:87 src/wmprog.cc:414 src/wmprog.cc:416 src/wmtaskbar.cc:243
 #: src/wmtaskbar.cc:245
 msgid "_Logout..."
-msgstr "Iz_logoties..."
+msgstr "_Izrakstīties…"
 
 #: src/wmdialog.cc:92
 msgid "_Restart icewm"
-msgstr "Pā_rstartēt icewm"
+msgstr "_Pārstartēt icewm"
 
 #: src/wmdialog.cc:93
 msgid "Reload ke_ys"
-msgstr ""
+msgstr "Pārlādēt _taustiņus"
 
 #: src/wmdialog.cc:94
 msgid "Reload _toolbar"
-msgstr ""
+msgstr "Pārlādēt _rīkjoslu"
 
 #: src/wmdialog.cc:95
 msgid "Reload win_options"
-msgstr ""
+msgstr "Pārlādēt logu _opcijas"
 
 #. TRANSLATORS: This appears in a group with others items, so please make the hotkeys unique in the set: # T_ile Horizontally, Ca_scade, _Arrange, _Minimize All, _Hide All, _Undo, Arrange _Icons, _Windows, _Refresh, _About, _Logout
 #: src/wmdialog.cc:96 src/wmprog.cc:382 src/wmtaskbar.cc:238
@@ -2395,71 +2541,71 @@ msgstr "P_ar"
 
 #: src/wmframe.cc:1437
 msgid "Rename"
-msgstr ""
+msgstr "Pārdēvēt"
 
 #: src/wmframe.cc:1438
 msgid "Rename the window title"
-msgstr ""
+msgstr "Pārdēvēt loga virsrakstu"
 
 #: src/wmframe.cc:1928
 msgid ""
 "WARNING! All unsaved changes will be lost when\n"
 "this client is killed. Do you wish to proceed?"
 msgstr ""
-"UZMANĪBU! Visas nesaglabātās izmaiņas tiks zaudētas, kad\n"
-"šis klients tiks nogalināts. Vai jūs vēlaties turpināt?"
+"BRĪDINĀJUMS! Ja šis klients tiks nobeigts, visas\n"
+"nesaglabātās izmaiņas tiks zaudētas. Vai turpināt?"
 
 #: src/wmframe.cc:1933
 msgid "Kill Client: "
-msgstr "Nogalināt klientu:"
+msgstr "Nobeigt klientu: "
 
 #: src/wmmenu.cc:37
 msgid "Missing command argument"
-msgstr "Trūkstošs komandas arguments"
+msgstr "Trūkst komandas argumenta"
 
 #: src/wmmenu.cc:55
-#, fuzzy, c-format
+#, c-format
 msgid "Bad argument %d to command '%s'"
-msgstr "Kļūdains arguments: %s priekš %s"
+msgstr "Nepareizs arguments %d komandai „%s”"
 
 #: src/wmmenu.cc:108
-#, fuzzy, c-format
+#, c-format
 msgid "Error at keyword '%s' for %s"
-msgstr "Kļūda atslēgā %s"
+msgstr "Kļūda pie atslēgvārda „%s” elementam %s"
 
 #: src/wmmenu.cc:150
-#, fuzzy, c-format
+#, c-format
 msgid "Error at %s '%s'"
-msgstr "Kļūda atslēgā %s"
+msgstr "Kļūda pie %s „%s”"
 
 #: src/wmmenu.cc:212
-#, fuzzy, c-format
+#, c-format
 msgid "Unexpected menu keyword: '%s'"
-msgstr "Nezināma darbība: `%s'"
+msgstr "Negaidīts izvēlnes atslēgvārds: „%s”"
 
 #: src/wmmenu.cc:266
-#, fuzzy, c-format
+#, c-format
 msgid "Error at menuprog '%s'"
-msgstr "Kļūda programmā %s"
+msgstr "Kļūda pie menuprog „%s”"
 
 #: src/wmmenu.cc:310
-#, fuzzy, c-format
+#, c-format
 msgid "Error at menuprogreload: '%s'"
-msgstr "Kļūda programmā %s"
+msgstr "Kļūda pie menuprogreload: „%s”"
 
 #: src/wmmenu.cc:337
 msgid "Missing filename argument to include statement"
-msgstr ""
+msgstr "Priekšrakstam include trūkst datnes nosaukuma argumenta"
 
 #: src/wmmenu.cc:355
-#, fuzzy, c-format
+#, c-format
 msgid "Error at includeprog '%s'"
-msgstr "Kļūda programmā %s"
+msgstr "Kļūda pie includeprog „%s”"
 
 #: src/wmmenu.cc:401
-#, fuzzy, c-format
+#, c-format
 msgid "Unknown keyword '%s'"
-msgstr "Nezināma darbība: `%s'"
+msgstr "Nezināms atslēgvārds „%s”"
 
 #: src/wmmenu.cc:415
 #, c-format
@@ -2467,24 +2613,26 @@ msgid ""
 "Unknown keyword for a non-container: '%s'.\n"
 "Expected either 'key' or 'runonce' here.\n"
 msgstr ""
+"Nezināms atslēgvārds elementam, kas nav konteiners: „%s”.\n"
+"Šeit jābūt „key” vai „runonce”.\n"
 
 #: src/wmmenu.cc:494
 #, c-format
 msgid "'%s' timed out!"
-msgstr ""
+msgstr "„%s” iestājās noildze!"
 
 #: src/wmmenu.cc:508
 #, c-format
 msgid "'%s' produces no output"
-msgstr ""
+msgstr "„%s” neizvada neko"
 
 #: src/wmmgr.cc:3739
 msgid "Missing program setxkbmap"
-msgstr ""
+msgstr "Trūkst programmas setxkbmap"
 
 #: src/wmmgr.cc:3740
 msgid "For keyboard switching, please install setxkbmap."
-msgstr ""
+msgstr "Lai pārslēgtu tastatūras, instalējiet setxkbmap."
 
 #: src/wmoption.cc:286
 #, c-format
@@ -2492,59 +2640,58 @@ msgid "Unknown window option: %s"
 msgstr "Nezināma loga opcija: %s"
 
 #: src/wmoption.cc:358
-#, fuzzy, c-format
+#, c-format
 msgid "Syntax error in window options on line %d of %s"
-msgstr "Sintakses kļūda logu opcijās"
+msgstr "Sintakses kļūda logu opcijās, %d. rinda datnē %s"
 
 #: src/wmpref.cc:101
-#, fuzzy
 msgid "Save Modifications"
-msgstr "Iemīļotākās lietojumprogrammas"
+msgstr "Saglabāt izmaiņas"
 
 #: src/wmpref.cc:179
 #, c-format
 msgid "Enter a new value for %s: "
-msgstr ""
+msgstr "Ievadiet jaunu %s vērtību: "
 
 #: src/wmprog.cc:320
 msgid "_Click to focus"
-msgstr ""
+msgstr "Fokusēt ar _klikšķi"
 
 #: src/wmprog.cc:321
 msgid "_Explicit focus"
-msgstr ""
+msgstr "_Tiešs fokuss"
 
 #: src/wmprog.cc:322
 msgid "_Sloppy mouse focus"
-msgstr ""
+msgstr "Brīvs _peles fokuss"
 
 #: src/wmprog.cc:323
 msgid "S_trict mouse focus"
-msgstr ""
+msgstr "_Stingrs peles fokuss"
 
 #: src/wmprog.cc:324
 msgid "_Quiet sloppy focus"
-msgstr ""
+msgstr "K_luss brīvais fokuss"
 
 #: src/wmprog.cc:325
 msgid "Custo_m"
-msgstr ""
+msgstr "Piel_āgots"
 
 #: src/wmprog.cc:337
 msgid "_Manual"
-msgstr ""
+msgstr "_Rokasgrāmata"
 
 #: src/wmprog.cc:338
 msgid "_Icewm(1)"
-msgstr ""
+msgstr "_Icewm(1)"
 
 #: src/wmprog.cc:339
 msgid "Icewm_Bg(1)"
-msgstr ""
+msgstr "Icewm_Bg(1)"
 
 #: src/wmprog.cc:340
 msgid "Ice_Sound(1)"
-msgstr ""
+msgstr "Ice_Sound(1)"
 
 #: src/wmprog.cc:368
 msgid "Programs"
@@ -2552,47 +2699,47 @@ msgstr "Programmas"
 
 #: src/wmprog.cc:372
 msgid "_Run..."
-msgstr "_Palaist..."
+msgstr "Pa_laist…"
 
 #. TRANSLATORS: This appears in a group with others items, so please make the hotkeys unique in the set: # T_ile Horizontally, Ca_scade, _Arrange, _Minimize All, _Hide All, _Undo, Arrange _Icons, _Windows, _Refresh, _About, _Logout
 #: src/wmprog.cc:376 src/wmtaskbar.cc:233
 msgid "_Windows"
-msgstr "_Logi"
+msgstr "L_ogi"
 
 #: src/wmprog.cc:387
 msgid "_Help"
-msgstr "Palī_gs"
+msgstr "_Palīdzība"
 
 #: src/wmprog.cc:392
 msgid "_Focus"
-msgstr ""
+msgstr "_Fokuss"
 
 #: src/wmprog.cc:397
 msgid "_Preferences"
-msgstr ""
+msgstr "I_estatījumi"
 
 #: src/wmprog.cc:402
 msgid "_Themes"
-msgstr "_Tēmas"
+msgstr "_Motīvi"
 
 #: src/wmprog.cc:406
 msgid "Se_ttings"
-msgstr ""
+msgstr "Ie_statījumi"
 
 #: src/wmsession.cc:214 src/wmsession.cc:230 src/wmsession.cc:240
 #, c-format
 msgid "Session Manager: Unknown line %s"
-msgstr "Sesiju pārvaldnieks: Nezināma rinda %s"
+msgstr "Sesiju pārvaldnieks: nezināma rinda %s"
 
 #. TRANSLATORS: This appears in a group with others items, so please make the hotkeys unique in the set: # T_ile Horizontally, Ca_scade, _Arrange, _Minimize All, _Hide All, _Undo, Arrange _Icons, _Windows, _Refresh, _About, _Logout
 #: src/wmtaskbar.cc:219 src/wmwinlist.cc:458 src/wmwinlist.cc:491
 msgid "Ca_scade"
-msgstr "Ka_skadēt"
+msgstr "_Kaskādē"
 
 #. TRANSLATORS: This appears in a group with others items, so please make the hotkeys unique in the set: # T_ile Horizontally, Ca_scade, _Arrange, _Minimize All, _Hide All, _Undo, Arrange _Icons, _Windows, _Refresh, _About, _Logout
 #: src/wmtaskbar.cc:221 src/wmwinlist.cc:459 src/wmwinlist.cc:492
 msgid "_Arrange"
-msgstr "S_akārtot"
+msgstr "Iz_kārtot"
 
 #. TRANSLATORS: This appears in a group with others items, so please make the hotkeys unique in the set: # T_ile Horizontally, Ca_scade, _Arrange, _Minimize All, _Hide All, _Undo, Arrange _Icons, _Windows, _Refresh, _About, _Logout
 #: src/wmtaskbar.cc:223 src/wmwinlist.cc:461 src/wmwinlist.cc:493
@@ -2602,59 +2749,54 @@ msgstr "_Minimizēt visus"
 #. TRANSLATORS: This appears in a group with others items, so please make the hotkeys unique in the set: # T_ile Horizontally, Ca_scade, _Arrange, _Minimize All, _Hide All, _Undo, Arrange _Icons, _Windows, _Refresh, _About, _Logout
 #: src/wmtaskbar.cc:225 src/wmwinlist.cc:462 src/wmwinlist.cc:494
 msgid "_Hide All"
-msgstr "_Noslēpt visus"
+msgstr "_Slēpt visus"
 
 #. TRANSLATORS: This appears in a group with others items, so please make the hotkeys unique in the set: # T_ile Horizontally, Ca_scade, _Arrange, _Minimize All, _Hide All, _Undo, Arrange _Icons, _Windows, _Refresh, _About, _Logout
 #: src/wmtaskbar.cc:227 src/wmwinlist.cc:463 src/wmwinlist.cc:495
 msgid "_Undo"
-msgstr "Atsa_ukt"
+msgstr "A_tsaukt"
 
 #. TRANSLATORS: This appears in a group with others items, so please make the hotkeys unique in the set: # T_ile Horizontally, Ca_scade, _Arrange, _Minimize All, _Hide All, _Undo, Arrange _Icons, _Windows, _Refresh, _About, _Logout
 #: src/wmtaskbar.cc:230
 msgid "Arrange _Icons"
-msgstr "Sakārtot _ikonas"
+msgstr "Izkārtot _ikonas"
 
 #. TRANSLATORS: This appears in a group with others items, so please make the hotkeys unique in the set: # T_ile Horizontally, Ca_scade, _Arrange, _Minimize All, _Hide All, _Undo, Arrange _Icons, _Windows, _Refresh, _About, _Logout
 #: src/wmtaskbar.cc:236
 msgid "_Refresh"
-msgstr "A_tsvaidzināt"
+msgstr "Atsvai_dzināt"
 
 #: src/wmtaskbar.cc:313 src/wmtaskbar.cc:1053
-#, fuzzy
 msgid "Hide Taskbar"
-msgstr "Uzdevumu josla"
+msgstr "Slēpt uzdevumu joslu"
 
 #: src/wmtaskbar.cc:336
-#, fuzzy
 msgid "Favorite Applications"
-msgstr "Iemīļotākās lietojumprogrammas"
+msgstr "Izlases lietotnes"
 
 #: src/wmtaskbar.cc:351
-#, fuzzy
 msgid "Window List Menu"
 msgstr "Logu saraksta izvēlne"
 
 #: src/wmtaskbar.cc:361
 msgid "Show Desktop"
-msgstr "Parādīt darbavirsmu"
+msgstr "Rādīt darbvirsmu"
 
 #: src/wmtaskbar.cc:1053
-#, fuzzy
 msgid "Show Taskbar"
-msgstr "Uzdevumu josla"
+msgstr "Rādīt uzdevumu joslu"
 
 #: src/wmwinlist.cc:83
 msgid "All Workspaces"
-msgstr "Visas darba vides"
+msgstr "Visas darba vietas"
 
 #: src/wmwinlist.cc:443
 msgid "_Show"
-msgstr "_Parādīt"
+msgstr "_Rādīt"
 
 #: src/wmwinlist.cc:446
-#, fuzzy
 msgid "_Raise"
-msgstr "P_aaugstināt"
+msgstr "Pa_celt"
 
 #: src/wmwinlist.cc:469
 msgid "Del"
@@ -2662,11 +2804,11 @@ msgstr "Del"
 
 #: src/wmwinlist.cc:473
 msgid "_Terminate Process"
-msgstr "Aizvēr_t procesu"
+msgstr "Izbeig_t procesu"
 
 #: src/wmwinlist.cc:474
 msgid "Kill _Process"
-msgstr "Nogalināt _procesu"
+msgstr "No_beigt procesu"
 
 #: src/wmwinlist.cc:509 src/wmwinlist.cc:510
 msgid "Window list"
@@ -2675,78 +2817,77 @@ msgstr "Logu saraksts"
 #: src/wmwinmenu.cc:100
 #, c-format
 msgid "%lu. Workspace %-.32s"
-msgstr "%lu. Darba vide %-.32s"
+msgstr "%lu. Darba vieta %-.32s"
 
 #: src/wpixres.cc:93 src/wpixres.cc:100
 #, c-format
 msgid "Image not readable: %s"
-msgstr ""
+msgstr "Attēls nav nolasāms: %s"
 
 #: src/yapp.cc:300
 #, c-format
 msgid "%s: select failed"
-msgstr ""
+msgstr "%s: select neizdevās"
 
 #: src/ycolor.cc:229 src/ycolor.cc:240
-#, fuzzy, c-format
+#, c-format
 msgid "Could not parse color \"%s\""
-msgstr "Nevaru ielādēt fontu \"%s\"."
+msgstr "Neizdevās parsēt krāsu „%s”"
 
 #: src/yconfig.cc:129
 #, c-format
 msgid "Unknown key name %s in %s"
-msgstr "Nezināms atslēgas nosaukums %s iekš %s"
+msgstr "Nezināms taustiņa nosaukums %s elementā %s"
 
 #: src/yconfig.cc:214 src/yconfig.cc:225 src/yconfig.cc:237
-#, fuzzy, c-format
+#, c-format
 msgid "Bad argument: %s for %s [%d,%d]"
-msgstr "Kļūdains arguments: %s priekš %s"
+msgstr "Nepareizs arguments: %s elementam %s [%d,%d]"
 
 #: src/ycursor.cc:112
 #, c-format
 msgid "Loading of pixmap \"%s\" failed: %s"
-msgstr "Pikseļu kartes \"%s\" ielāde neizdevās: %s"
+msgstr "Neizdevās ielādēt pikseļkarti „%s”: %s"
 
 #: src/ycursor.cc:136 src/ycursor.cc:189
 #, c-format
 msgid "Loading of pixmap \"%s\" failed"
-msgstr "Pikseļkartes \"%s\" ielāde neizdevās"
+msgstr "Neizdevās ielādēt pikseļkarti „%s”"
 
 #: src/ycursor.cc:264
 #, c-format
 msgid "BUG? Imlib was able to read \"%s\""
-msgstr "BLUSA? Imlib varēja nolasīt \"%s\""
+msgstr "KĻŪDA? Imlib spēja nolasīt „%s”"
 
 #: src/ycursor.cc:301
 #, c-format
 msgid "BUG? Malformed XPM header but Imlib was able to parse \"%s\""
-msgstr ""
-"BLUSA? Nekorekti noformēta XPM galvene, bet Imlib varēja noparsēt \"%s\""
+msgstr "KĻŪDA? Nepareizi veidota XPM galvene, bet Imlib spēja parsēt „%s”"
 
 #: src/ycursor.cc:310
 #, c-format
 msgid "BUG? Unexpected end of XPM file but Imlib was able to parse \"%s\""
-msgstr "BLUSA? Negaidītas XPM faila beigas, bet Imlib varēja noparsēt \"%s\""
+msgstr "KĻŪDA? Negaidītas XPM datnes beigas, bet Imlib spēja parsēt „%s”"
 
 #: src/ycursor.cc:313
-#, fuzzy, c-format
+#, c-format
 msgid "BUG? Unexpected character but Imlib was able to parse \"%s\""
-msgstr "BLUSA? Negaidīts simbols, bet Imlib varēja noparsēt \"%s\""
+msgstr "KĻŪDA? Negaidīta rakstzīme, bet Imlib spēja parsēt „%s”"
 
 #: src/yfontcore.cc:121 src/yfontxft.cc:137
 #, c-format
 msgid "Could not load font \"%s\"."
-msgstr "Nevaru ielādēt fontu \"%s\"."
+msgstr "Neizdevās ielādēt fontu „%s”."
 
 #: src/yfontcore.cc:233
 #, c-format
 msgid "Missing codesets for fontset \"%s\":"
-msgstr "Trūkstošas kodu kopas fontu kopai \"%s\":"
+msgstr "Fontu kopai „%s” trūkst kodu kopu:"
 
 #: src/yfontcore.cc:261
 #, c-format
 msgid "Could not load fontset \"%s\"."
-msgstr "Nevaru ielādēt fontu kopu \"%s\"."
+msgstr "Neizdevās ielādēt fontu kopu „%s”."
 
 #: src/yinputline.cc:42
 msgid "_Copy"
@@ -2758,48 +2899,46 @@ msgstr "Ctrl+C"
 
 #: src/yinputline.cc:43
 msgid "Cu_t"
-msgstr "Izgriez_t"
+msgstr "Iz_griezt"
 
 #: src/yinputline.cc:44
 msgid "_Paste"
-msgstr "Ies_praust"
+msgstr "_Ielīmēt"
 
 #: src/yinputline.cc:45
 msgid "Paste _Selection"
-msgstr "Iespraust _iezīmēto"
+msgstr "Ielīmēt atla_si"
 
 #: src/yinputline.cc:45
-#, fuzzy
 msgid "Ctrl+P"
-msgstr "Ctrl+Q"
+msgstr "Ctrl+P"
 
 #: src/yinputline.cc:47
 msgid "Select _All"
-msgstr "Iezīmēt _visu"
+msgstr "_Atlasīt visu"
 
 #: src/yinputline.cc:47
 msgid "Ctrl+A"
 msgstr "Ctrl+A"
 
 #: src/ylocale.cc:59
-#, fuzzy
 msgid "Locale not supported by C library or Xlib. Falling back to 'C' locale'."
-msgstr "C bibliotēka neatbalsta šo lokāli. Atkrītu uz 'C' lokāli."
+msgstr "C bibliotēka vai Xlib neatbalsta šo lokāli. Tiek lietota lokāle „C”."
 
 #: src/ylocale.cc:93
 msgid ""
 "Failed to determinate the current locale's codeset. Assuming ISO-8859-1.\n"
-msgstr "Neizdevās noteikt tekošās lokāles kodu kopu. Pieņemam ISO-8859-1.\n"
+msgstr "Neizdevās noteikt pašreizējās lokāles kodu kopu. Pieņem ISO-8859-1.\n"
 
 #: src/ylocale.cc:126 src/ylocale.cc:134
 #, c-format
 msgid "iconv doesn't supply (sufficient) %s to %s converters."
-msgstr "iconv nepiedāvā pietiekami derīgus pārveidotājus no %s uz %s."
+msgstr "iconv nenodrošina (pietiekamus) pārveidotājus no %s uz %s."
 
 #: src/ylocale.cc:239
 #, c-format
 msgid "Invalid multibyte string \"%s\": %s"
-msgstr "Kļūdaina vairākbaitu virkne \"%s\": %s"
+msgstr "Nederīga vairākbaitu virkne „%s”: %s"
 
 #: src/ymsgbox.cc:48
 msgid "_OK"
@@ -2807,47 +2946,48 @@ msgstr "_Labi"
 
 #: src/ysmapp.cc:95
 msgid "$USER or $LOGNAME not set?"
-msgstr "$USER vai $LOGNAME nav uzstādīts?"
+msgstr "Vai nav iestatīts $USER vai $LOGNAME?"
 
 #: src/yurl.cc:145
-#, fuzzy, c-format
+#, c-format
 msgid "Failed to parse URL \"%s\"."
-msgstr "Nevarēju atvērt %s: %s"
+msgstr "Neizdevās parsēt URL „%s”."
 
 #: src/yurl.cc:161
 #, c-format
 msgid "Incomplete hex escape in URL at position %d."
-msgstr ""
+msgstr "URL pozīcijā %d ir nepilnīga heksadecimālā atsoļa secība."
 
 #: src/yurl.cc:167
 #, c-format
 msgid "Invalid hex escape in URL at position %d."
-msgstr ""
+msgstr "URL pozīcijā %d ir nederīga heksadecimālā atsoļa secība."
 
 #: src/yxapp.cc:1010
 msgid ""
 "  -d, --display=NAME  NAME of the X server to use.\n"
 "  --sync              Synchronize X11 commands.\n"
 msgstr ""
+"  -d, --display=NOSAUKUMS  Lietojamā X servera NOSAUKUMS.\n"
+"  --sync              Sinhronizēt X11 komandas.\n"
 
 #: src/yximage.cc:173
-#, fuzzy
 msgid "Support for PNG images was not enabled"
-msgstr "%s interfeisa atbalsts nav iekompilēts."
+msgstr "PNG attēlu atbalsts nav iespējots"
 
 #: src/yximage.cc:181
 msgid "Support for JPEG images was not enabled"
-msgstr ""
+msgstr "JPEG attēlu atbalsts nav iespējots"
 
 #: src/yximage.cc:187
-#, fuzzy, c-format
+#, c-format
 msgid "Unsupported file format: %s"
-msgstr "Neatbalstīts interfeiss: %s."
+msgstr "Neatbalstīts datnes formāts: %s"
 
 #: src/yximage.cc:191 src/yximage.cc:214
-#, fuzzy, c-format
+#, c-format
 msgid "Could not load image \"%s\""
-msgstr "Nevaru atrast pikseļu karti %s"
+msgstr "Neizdevās ielādēt attēlu „%s”"
 
 #~ msgid "Limit _Workarea"
 #~ msgstr "Ierobežot _darba apgabalu"
