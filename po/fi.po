@@ -9,8 +9,8 @@ msgstr ""
 "Project-Id-Version: IceWM 1.2.14\n"
 "Report-Msgid-Bugs-To: https://github.com/ice-wm/icewm/issues\n"
 "POT-Creation-Date: 2026-12-06 18:46+0100\n"
-"PO-Revision-Date: 2024-11-23 21:48+0000\n"
-"Last-Translator: Rantala <toni.rantala@protonmail.com>\n"
+"PO-Revision-Date: 2026-12-27 21:14+0000\n"
+"Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/icewm/icewm-1-4-"
 "branch/fi/>\n"
 "Language: fi\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.8.4\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: src/aapm.cc:113
 #, c-format
@@ -1845,7 +1845,7 @@ msgstr "Katkaise rivit"
 #: src/icewmbg.cc:35 src/icewmbg.cc:374
 #, c-format
 msgid "Failed to load image '%s'."
-msgstr "Kuvan '%s' lataus epäonnistui."
+msgstr "Kuvan \"%s\" lataus epäonnistui."
 
 #: src/icewmbg.cc:970
 #, fuzzy
@@ -2334,7 +2334,7 @@ msgstr ""
 #: src/wmapp.cc:1804
 #, c-format
 msgid "%s configuration directories:\n"
-msgstr ""
+msgstr "%s-määrityshakemistot\n"
 
 #: src/wmapp.cc:1892
 #, c-format
@@ -2441,19 +2441,19 @@ msgstr "_Tietoja"
 
 #: src/wmframe.cc:1437
 msgid "Rename"
-msgstr ""
+msgstr "Nimeä uudelleen"
 
 #: src/wmframe.cc:1438
 msgid "Rename the window title"
-msgstr ""
+msgstr "Nimeä ikkunan otsikko uudelleen"
 
 #: src/wmframe.cc:1928
 msgid ""
 "WARNING! All unsaved changes will be lost when\n"
 "this client is killed. Do you wish to proceed?"
 msgstr ""
-"VAROITUS! Kaikki tallentamattomat muutokset tässä\n"
-"asiakkaassa menetetään kun se tapetaan. Haluatko jatkaa?"
+"VAROITUS! Kaikki tallentamattomat muutokset menetetään,\n"
+"kun tämä asiakasohjelma tapetaan. Haluatko jatkaa?"
 
 #: src/wmframe.cc:1933
 msgid "Kill Client: "
