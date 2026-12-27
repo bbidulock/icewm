@@ -29,6 +29,7 @@ public:
     unsigned w, h;
     int p, q;
     int priority;
+    int focusIndex;
     char letter;
     bool damaged;
     bool updated;
@@ -122,6 +123,7 @@ private:
     void backdrop();
     void backfill(int x, int y, unsigned w, unsigned h);
     void discard();
+    void redirectFrame(YFrameWindow* frame);
     Preview* createPreview(YFrameClient* client, YFrameWindow* frame);
     int previewWidth() const;
     int previewHeight() const;
@@ -154,6 +156,7 @@ private:
     int active;
     int viewables;
     bool exposed;
+    bool redirectPreviews;
     unsigned keyPressed;
     unsigned modsDown;
 
@@ -162,6 +165,7 @@ private:
     YRect rect;
     Placer place;
     lazy<YTimer> fUpdateTimer;
+    YArray<YFrameWindow*> redirectedFrames;
 
     typedef YArrayIterator<Preview*> PreviewIterator;
 };

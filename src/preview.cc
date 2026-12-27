@@ -7,6 +7,7 @@
 #include "yprefs.h"
 #include "keysyms.h"
 #include <X11/Xatom.h>
+#include <X11/extensions/Xcomposite.h>
 #include <ctype.h>
 
 namespace {
@@ -24,6 +25,7 @@ Preview::Preview(YFrameClient* client, YFrameWindow* frame,
     source(None),
     x(0), y(0),
     priority(0),
+    focusIndex(0),
     letter(0),
     damaged(false),
     updated(false)
@@ -315,19 +317,7 @@ int SwitchPreview::compare(const void* v1, const void* v2) {
         }
     }
 
-    int dw = p1->frame->getWorkspace() - p2->frame->getWorkspace();
-    if (dw)
-        return dw;
-
-    int dx = p1->frame->x() - p2->frame->x();
-    if (dx)
-        return dx;
-
-    int dy = p1->frame->y() - p2->frame->y();
-    if (dy)
-        return dy;
-
-    return 0;
+    return p1->focusIndex - p2->focusIndex;
 }
 
 Switcher* Switcher::newSwitchPreview(YWindow* parent) {
@@ -349,6 +339,7 @@ SwitchPreview::SwitchPreview(YWindow* parent) :
     active(-1),
     viewables(0),
     exposed(false),
+    redirectPreviews(xapp->alpha() == false && composite.supported),
     keyPressed(0),
     modsDown(0)
 {
@@ -381,6 +372,12 @@ SwitchPreview::~SwitchPreview() {
     for (PreviewIterator iter = views.iterator(); ++iter; ) {
         context.remove(iter->client->handle());
         delete *iter;
+    }
+    if (manager->notShutting()) {
+        for (YFrameWindow* frame : redirectedFrames) {
+            XCompositeUnredirectWindow(xapp->display(), frame->handle(),
+                                       CompositeRedirectAutomatic);
+        }
     }
     discard();
 }
@@ -595,12 +592,35 @@ void SwitchPreview::prioritize() {
 }
 
 void SwitchPreview::sortViews() {
+    int count = views.getCount();
+    for (int i = 0; i < count; ++i)
+        views[i]->focusIndex = count + i;
+
+    int index = 0;
+    for (YFrameIter iter = manager->focusedReverseIterator(); ++iter; ) {
+        for (YFrameClient* client : iter->clients()) {
+            Preview* prev = context.find(client->handle());
+            if (prev) {
+                prev->focusIndex = index++;
+            }
+        }
+    }
+
     if (viewables > 1)
         qsort(&*views, viewables, sizeof(Preview*), compare);
 }
 
+void SwitchPreview::redirectFrame(YFrameWindow* frame) {
+    if (redirectPreviews && find(redirectedFrames, frame) == YBaseArray::npos) {
+        XCompositeRedirectWindow(xapp->display(), frame->handle(),
+                                 CompositeRedirectAutomatic);
+        redirectedFrames.append(frame);
+    }
+}
+
 Preview* SwitchPreview::createPreview(YFrameClient* client, YFrameWindow* frame) {
     if (client->adopted()) {
+        redirectFrame(frame);
         Window window = client->handle();
         Preview* prev = context.find(window);
         if (prev == nullptr) {
@@ -648,6 +668,7 @@ void SwitchPreview::destroyedClient(YFrameClient* client) {
 }
 
 void SwitchPreview::destroyedFrame(YFrameWindow* frame) {
+    findRemove(redirectedFrames, frame);
     bool redraw = false;
     for (int i = views.getCount(); 0 < i--; ) {
         Preview* prev = views[i];
@@ -696,6 +717,11 @@ void SwitchPreview::createdClient(YFrameWindow* frame, YFrameClient* client) {
 void SwitchPreview::transfer(YFrameClient* client, YFrameWindow* frame) {
     for (int i = 0; i < views.getCount(); ++i) {
         if (views[i]->client == client) {
+            if (views[i]->source) {
+                xapp->freePicture(views[i]->source);
+                views[i]->source = None;
+            }
+            redirectFrame(frame);
             views[i]->frame = frame;
             break;
         }
