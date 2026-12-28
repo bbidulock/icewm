@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: IceWM 1.2.14\n"
 "Report-Msgid-Bugs-To: https://github.com/ice-wm/icewm/issues\n"
 "POT-Creation-Date: 2026-12-06 18:46+0100\n"
-"PO-Revision-Date: 2026-12-27 21:14+0000\n"
+"PO-Revision-Date: 2026-12-28 19:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/icewm/icewm-1-4-"
 "branch/fi/>\n"
@@ -23,7 +23,7 @@ msgstr ""
 #: src/aapm.cc:113
 #, c-format
 msgid "Can't open the APM device %s"
-msgstr "APM -laitetta %s ei voitu avata"
+msgstr "APM-laitetta %s ei voitu avata"
 
 #: src/aapm.cc:121 src/aapm.cc:139
 #, c-format
@@ -90,7 +90,7 @@ msgstr "°C"
 #: src/acpustatus.cc:561
 #, c-format
 msgid "CPU %s Load: %3.2f %3.2f %3.2f, %u"
-msgstr "CPU %s Kuorma: %3.2f %3.2f %3.2f, %u"
+msgstr "CPU %s kuorma: %3.2f %3.2f %3.2f, %u"
 
 #: src/acpustatus.cc:567
 #, c-format
@@ -117,7 +117,7 @@ msgid ""
 "ACPI Temp: "
 msgstr ""
 "\n"
-"ACPI Lämpö: "
+"ACPI lämpö: "
 
 #: src/acpustatus.cc:601 src/acpustatus.cc:639
 #, c-format
@@ -126,7 +126,7 @@ msgid ""
 "CPU Freq: %.3fGHz"
 msgstr ""
 "\n"
-"CPU Taajuus: %.3fGHz"
+"CPU taajuus: %.3fGHz"
 
 #: src/acpustatus.cc:616 src/acpustatus.cc:904
 msgid "CPU"
@@ -161,7 +161,7 @@ msgstr "_Erikseen"
 #: src/akeyboard.cc:78 src/icesm.cc:478 src/wmmenu.cc:499
 #, c-format
 msgid "%s exited with status %d."
-msgstr "%s poistunut tila %d."
+msgstr "%s poistui tilalla %d."
 
 #: src/akeyboard.cc:81 src/icesm.cc:484 src/icesm.cc:638 src/wmmenu.cc:502
 #, c-format
@@ -1356,7 +1356,7 @@ msgstr ""
 #: src/icehelp.cc:2592
 #, c-format
 msgid "Ignoring option '%s'"
-msgstr "Tuntematon toiminto '%s'"
+msgstr "Ohitetaan vaihtoehto \"%s\""
 
 #: src/icelist.cc:60
 msgid "List View"
@@ -1912,7 +1912,7 @@ msgstr ""
 #: src/icewmbg.cc:1251 src/wmapp.cc:1981
 #, c-format
 msgid "Unrecognized option '%s'."
-msgstr "Tuntematon optio '%s'."
+msgstr "Tunnistamaton vaihtoehto \"%s\"."
 
 #: src/icewmbg.cc:1338
 msgid "Cannot start, because another icewmbg is still running."
@@ -2396,7 +2396,7 @@ msgstr "Teeman lataus epäonnistui %s"
 #: src/wmconfig.cc:113
 #, c-format
 msgid "Unknown value '%s' for option '%s'."
-msgstr "Tuntematon arvo '%s' valinnalla '%s'."
+msgstr "Tuntematon arvo \"%s\" vaihtoehdolle \"%s\"."
 
 #: src/wmconfig.cc:175 src/wmsave.cc:306
 #, c-format
@@ -2419,20 +2419,19 @@ msgstr "_Kirjaudu ulos..."
 
 #: src/wmdialog.cc:92
 msgid "_Restart icewm"
-msgstr "Uudelleenkäynnistä _IceWM"
+msgstr "Uudelleenkäynnistä _icewm"
 
 #: src/wmdialog.cc:93
-#, fuzzy
 msgid "Reload ke_ys"
-msgstr "Lataa uudelleen"
+msgstr "Lataa _avaimet uudelleen"
 
 #: src/wmdialog.cc:94
 msgid "Reload _toolbar"
-msgstr ""
+msgstr "Lataa _työkalurivi uudelleen"
 
 #: src/wmdialog.cc:95
 msgid "Reload win_options"
-msgstr ""
+msgstr "Lataa _ikkuna-asetukset uudelleen"
 
 #. TRANSLATORS: This appears in a group with others items, so please make the hotkeys unique in the set: # T_ile Horizontally, Ca_scade, _Arrange, _Minimize All, _Hide All, _Undo, Arrange _Icons, _Windows, _Refresh, _About, _Logout
 #: src/wmdialog.cc:96 src/wmprog.cc:382 src/wmtaskbar.cc:238
@@ -2466,17 +2465,17 @@ msgstr "Puuttuva komentoargumentti"
 #: src/wmmenu.cc:55
 #, c-format
 msgid "Bad argument %d to command '%s'"
-msgstr "Virheellinen argumentti: %d komennolle '%s'"
+msgstr "Virheellinen argumentti %d komennolle \"%s\""
 
 #: src/wmmenu.cc:108
 #, c-format
 msgid "Error at keyword '%s' for %s"
-msgstr "Virhe avainsanaassa '%s' %s:lle"
+msgstr "Virhe avainsanassa \"%s\" kohteelle %s"
 
 #: src/wmmenu.cc:150
 #, c-format
 msgid "Error at %s '%s'"
-msgstr "Virhe %s '%s':ssa"
+msgstr "Virhe kohdassa %s \"%s\""
 
 #: src/wmmenu.cc:212
 #, fuzzy, c-format
@@ -2825,7 +2824,8 @@ msgstr "Ctrl+A"
 #: src/ylocale.cc:59
 msgid "Locale not supported by C library or Xlib. Falling back to 'C' locale'."
 msgstr ""
-"C-kirjasto tai xlib ei tue kieliasetusta. Palataan takaisin 'C' locale'."
+"C-kirjasto tai Xlib ei tue maa-asetusta. Palataan käyttämään \"C\"-maa-"
+"asetusta."
 
 #: src/ylocale.cc:93
 msgid ""
