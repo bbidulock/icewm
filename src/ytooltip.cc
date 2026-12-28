@@ -125,7 +125,9 @@ void YToolTip::leave() {
 void YToolTipWindow::locate(YWindow *wfor) {
     int x = wfor->x(), y = wfor->y();
     for (YWindow* parent = wfor->parent(); parent; parent = parent->parent()) {
-        if (parent == desktop || hasbit(parent->getStyle(), wsManager)) {
+        if (parent == desktop ||
+            (hasbit(parent->getStyle(), wsManager) &&
+             notbit(parent->getStyle(), wsNoExpose))) {
             break;
         } else {
             x += parent->x();
