@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: IceWM 1.2.14\n"
 "Report-Msgid-Bugs-To: https://github.com/ice-wm/icewm/issues\n"
 "POT-Creation-Date: 2026-12-06 18:46+0100\n"
-"PO-Revision-Date: 2026-12-28 19:14+0000\n"
+"PO-Revision-Date: 2026-12-29 19:14+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/icewm/icewm-1-4-"
 "branch/fi/>\n"
@@ -596,7 +596,7 @@ msgstr "3D-grafiikka"
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: Accessibility
 #: src/fdospecgen.h:174 src/fdospecgen.h:180
 msgid "Accessibility"
-msgstr "Saavutettavuus"
+msgstr "Esteettömyys"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: An action game
 #: src/fdospecgen.h:186
@@ -1145,7 +1145,7 @@ msgstr "Hakemisto"
 
 #: src/icehelp.cc:1359
 msgid "Find..."
-msgstr "Etsi…"
+msgstr "Etsi..."
 
 #: src/icehelp.cc:1359
 msgid "Ctrl+F"
