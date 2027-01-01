@@ -1120,6 +1120,14 @@ Theme author, e-mail address, credits.
 
 Description of the theme, credits.
 
+=item B<ThemeWebsite>=""
+
+Website of the theme.
+
+=item B<License>=""
+
+License of the theme.
+
 =item B<Look>="nice"
 
 Choose a theme look from one of:

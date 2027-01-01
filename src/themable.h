@@ -48,6 +48,8 @@ XSV(const char *, titleButtonsRight,            "xmir")
 XSV(const char *, titleButtonsSupported,        "xmis")
 XSV(const char *, themeAuthor,                  0)
 XSV(const char *, themeDescription,             0)
+XSV(const char *, themeWebsite,                 0)
+XSV(const char *, themeLicense,                 0)
 
 XFV(const char *, titleFontName,                FONT(12,120), FSANS)
 XFV(const char *, menuFontName,                 BOLDFONT(10,100), FSMAL)
@@ -198,6 +200,8 @@ cfoption icewm_themable_preferences[] = {
 
     OSV("ThemeAuthor",                          &themeAuthor,                   "Theme author, e-mail address, credits"),
     OSV("ThemeDescription",                     &themeDescription,              "Description of the theme, credits"),
+    OSV("ThemeWebsite",                         &themeWebsite,                  "Website of the theme"),
+    OSV("License",                              &themeLicense,                  "License of the theme"),
 
     OSV("TitleButtonsLeft",                     &titleButtonsLeft,              "Titlebar buttons from left to right (x=close, m=max, i=min, h=hide, r=rollup, s=sysmenu, d=depth)"),
     OSV("TitleButtonsRight",                    &titleButtonsRight,             "Titlebar buttons from right to left (x=close, m=max, i=min, h=hide, r=rollup, s=sysmenu, d=depth)"),
