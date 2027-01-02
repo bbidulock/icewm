@@ -124,12 +124,15 @@ void YToolTip::leave() {
 
 void YToolTipWindow::locate(YWindow *wfor) {
     int x = wfor->x(), y = wfor->y();
+    YWindow* last = wfor;
     for (YWindow* parent = wfor->parent(); parent; parent = parent->parent()) {
-        if (parent == desktop || hasbit(parent->getStyle(), wsManager)) {
+        if (parent == desktop || (hasbit(parent->getStyle(), wsManager) &&
+                                  (last->x() || last->y()))) {
             break;
         } else {
             x += parent->x();
             y += parent->y();
+            last = parent;
         }
     }
     int screen = desktop->getScreenForRect(x, y, wfor->width(), wfor->height());
